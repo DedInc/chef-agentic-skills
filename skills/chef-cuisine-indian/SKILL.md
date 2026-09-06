@@ -1,6 +1,7 @@
 ---
 name: chef-cuisine-indian
-description: Indian cuisine authority — the spice CHEMISTRY layer: blooming (tadka/tarka), masala building, onion-tomato-ginger-garlic base grammar, regional map (north dairy-wheat vs south coconut-rice-ferment), dal mastery, curry architecture without curry powder, and breads. Use whenever the user cooks Indian food, mentions curry, dal, masala, tadka, biryani, paneer, or wants to understand WHY spices are toasted, bloomed, or added in stages.
+description: >-
+  Indian cuisine authority — the spice CHEMISTRY layer: blooming (tadka/tarka), masala building, onion-tomato-ginger-garlic base grammar, regional map (north dairy-wheat vs south coconut-rice-ferment), dal mastery, curry architecture without curry powder, and breads. Use whenever the user cooks Indian food, mentions curry, dal, masala, tadka, biryani, paneer, or wants to understand WHY spices are toasted, bloomed, or added in stages.
 ---
 
 # Chef Indian Cuisine
@@ -18,7 +19,7 @@ Indian cooking is applied spice chemistry: WHEN a spice enters the pot matters m
 ## The base grammar (the engine of most curries)
 **Onion → ginger-garlic → tomato → ground spices → main ingredient → liquid → finish.**
 - Onions have THREE doneness dialects: soft-translucent (light curries), golden (standard), deep-brown/bhuna (rich gravies, biryani) — the color you stop at defines the dish's soul. Rushing this stage is the #1 home failure; honest timing: golden 15 min, brown 25–30 (doneness table rules apply).
-- Ginger-garlic paste (1:1, blitzed with a little oil, keeps a week refrigerated / freezes in cubes) = mise en place infrastructure.
+- Ginger-garlic paste (1:1) is useful mise en place; refrigerate only for a source-supported short window or freeze in portions. Do not infer a week-long allowance from added oil.
 - **Bhuna (fry-till-oil-separates):** after tomatoes+spices, cook until fat visibly beads at the edges — the cue that raw tomato water is gone and the masala is DONE. This visual checkpoint is the Indian equivalent of the fork-test: wait for it, always.
 
 ## Dal mastery (the daily protein of a billion people)

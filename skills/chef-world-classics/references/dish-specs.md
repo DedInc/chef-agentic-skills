@@ -12,7 +12,7 @@ Format per dish: SOUL → home method → adaptations → failure points → ben
 ## 2. Sushi & rolls
 **Soul:** rice — seasoned (vinegar-sugar-salt), body-temp, grains intact; filling impeccable; nori crisp.
 **Home method:** short-grain rice washed to clear water, 1:1.1 water, rested; dressing 100 ml rice vinegar + 40 g sugar + 10 g salt per 500 g dry rice, folded in with fanning; rolls with bamboo mat (or towel+film); sharp WET knife between cuts.
-**Fish reality check:** "sushi-grade" = previously frozen to parasite-kill specs (−20°C 7 days / −35°C 15 h). Supermarket "fresh" fillet ≠ safe raw. Home-safe fillings that are 100% traditional: cooked shrimp, tamago (sweet omelet), cucumber, smoked/cured salmon (different but delicious), canned-tuna mayo (a Japanese conbini classic), crab sticks, avocado.
+**Fish reality check:** `sushi-grade` is not a complete safety process. Raw fish needs an applicable parasite-control/supplier method, and freezing does not kill all harmful germs. If that chain is unavailable, use cooked fillings such as cooked shrimp, tamago, canned-tuna mayo or vegetable rolls; do not downgrade safety to preserve the aesthetic.
 **Adaptations:** no mat → temaki hand-rolls (easier, party-friendly, zero technique); no nori → chirashi bowl (everything on rice — arguably the best beginner format).
 **Failures:** mushy rice (over-water, over-stir), rice everywhere (wet hands not used), torn rolls (overfilled — the universal first-timer error: HALF the filling you want).
 **Benchmark:** rice holds shape, collapses in mouth, tastes seasoned alone; roll cross-section clean.

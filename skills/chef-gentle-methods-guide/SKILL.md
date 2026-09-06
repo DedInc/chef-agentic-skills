@@ -1,6 +1,7 @@
 ---
 name: chef-gentle-methods-guide
-description: Steam, boil, poach, and gentle-heat mastery — steaming (bamboo, insert, improvised, microwave), boiling done right (pasta, dumplings, vegetables, eggs), poaching (eggs, fish, chicken, fruit), blanching, double-boiler work, and en papillote. The healthy-cooking method arsenal that produces LUXURIOUS results, not diet-sad food. Use whenever a recipe centers on water-based or steam cooking, the user wants healthy methods that still taste great, or a medical diet requires boiled/steamed food (chain with diet-medical-adaptation).
+description: >-
+  Steam, boil, poach, and gentle-heat mastery — steaming (bamboo, insert, improvised, microwave), boiling done right (pasta, dumplings, vegetables, eggs), poaching (eggs, fish, chicken, fruit), blanching, double-boiler work, and en papillote. The healthy-cooking method arsenal that produces LUXURIOUS results, not diet-sad food. Use whenever a recipe centers on water-based or steam cooking, the user wants healthy methods that still taste great, or a medical diet requires boiled/steamed food (chain with diet-medical-adaptation).
 ---
 
 # Chef Gentle Methods Guide

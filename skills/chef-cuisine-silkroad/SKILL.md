@@ -1,6 +1,7 @@
 ---
 name: chef-cuisine-silkroad
-description: Middle Eastern, Turkish, and Central Asian cuisine authority — the mezze system, kebab and mangal craft, tagine and stew logic, rice pilaf civilization (plov lineage), dough belt (lavash, pide, manty, samsa), yogurt-herb-spice grammar, and tandyr adaptation. Use whenever the user cooks Middle Eastern, Turkish, Persian, Caucasian, or Central Asian food — hummus, kebab, shakshuka, plov, manty, lagman, samsa, dolma — or mentions mangal/tandyr cooking.
+description: >-
+  Middle Eastern, Turkish, and Central Asian cuisine authority — the mezze system, kebab and mangal craft, tagine and stew logic, rice pilaf civilization (plov lineage), dough belt (lavash, pide, manty, samsa), yogurt-herb-spice grammar, and tandyr adaptation. Use whenever the user cooks Middle Eastern, Turkish, Persian, Caucasian, or Central Asian food — hummus, kebab, shakshuka, plov, manty, lagman, samsa, dolma — or mentions mangal/tandyr cooking.
 ---
 
 # Chef Silk Road Cuisine (Middle East · Turkey · Central Asia)
@@ -21,7 +22,7 @@ A table of small plates = the original grazing menu: hummus (tahini+lemon+garlic
 ## Kebab & mangal craft
 - **Ground kebab (lyulya/kofta/adana):** fatty lamb or beef (20–30% fat, hand-chopped ideal) + onion JUICE-SQUEEZED (water = kebab falls off skewer — the classic failure) + salt kneaded to TACKY (myosin bind, same science as sausage) + chill hard before skewering. No mangal: rage-hot cast iron or broiler close to element.
 - **Chunk kebab (shashlik):** marinade = onion purée + salt + black pepper + (optional) yogurt or narsharab; NOT vinegar-drowning (tough surface myth — meat-guide marinade science); cubes uniform, fat cube between meat cubes; high heat, turn by crust-release cue.
-- **Home fire adaptation:** cast iron + finishing under broiler ≈ 80% mangal; liquid smoke drops or smoked paprika = declared trade; balcony-safe. Tandyr breads → skillet-plus-broiler (the same mechanism swap as pizza — `chef-equipment-gastrophysics`).
+- **Home fire adaptation:** cast iron + finishing under broiler ≈ 80% mangal; liquid smoke drops or smoked paprika = declared trade; for any actual flame/charcoal setup, use only a location and appliance allowed by its instructions and local rules. Tandyr breads → skillet-plus-broiler (the same mechanism swap as pizza — `chef-equipment-gastrophysics`).
 
 ## The stew-and-rice civilization
 - **Pilaf logic** (plov is the crown, spec in world-classics): fat → protein → onion → carrot/aromatics → liquid → rice on top, NEVER stirred. Variants: Uzbek plov, Persian polow (with tahdig — the crust as the prize: oil+yogurt-rice layer on the pot bottom, low heat 30–40 min, flip like a cake — cliff-edge but glorious), Turkish bulgur pilavı (budget king).

@@ -6,20 +6,21 @@ Format: primary cue → verification → timer range (orientation only). Temps i
 | Food | Primary cues | Verification | Orientation |
 |---|---|---|---|
 | Steak | Firmness vs your palm base: raw=soft cheek, medium-rare=thumb-to-middle-finger pad; juices bead red→pink on surface | Thermometer 52/57/63 (rare/med-rare/medium); rest 5–10 min | 3–5 min/side, 2.5 cm, hot pan |
-| Chicken breast | Flesh fully opaque, springs back from a poke, juices clear not pink | 63°C + 3 min rest (or 74 instant) | 6–8 min/side pan; 20–25 min oven 200°C |
-| Chicken thighs/legs | Meat pulls back from bone ends; joint wiggles loosely; juices clear at the bone | 75–85°C (thighs IMPROVE past done — forgiving) | 35–45 min oven 200°C |
-| Whole chicken | Leg joint wiggles freely; juices from cavity run clear | 63°C breast / 75+ thigh | 50–70 min 200°C per ~1.5 kg |
+| Chicken breast | Browning/firmness guide quality only | **74°C internal** | time varies by thickness and method |
+| Chicken thighs/legs | Tenderness and joint movement guide texture | **74°C minimum internal**; higher can improve thigh texture | time varies |
+| Whole chicken | Browning and joint movement guide quality | **74°C in the relevant thickest parts** | time varies by size/oven |
 | Braises (any) | FORK TEST: meat yields with no fight, threads apart with a twist — time is irrelevant, the collagen decides | Fork twist; if it resists — not "a bit more", usually 30–60 min more | 2.5–4 h at 160°C oven |
-| Ground meat (kotlety/burgers) | No pink at center cut; juices clear; firm through | 71°C — non-negotiable (safety) | 4–5 min/side medium |
+| Ground meat (non-poultry) | Browning/firmness guide quality only | **71°C internal** | time varies |
+| Ground poultry | Browning/firmness guide quality only | **74°C internal** | time varies |
 | Pork chops | Slight blush OK by modern standards; firm-springy | 63°C + rest | 4–6 min/side |
 | Meatballs in sauce | Float slightly, firm to a gentle press | Cut one open: no raw center | 15–20 min simmering |
 
 ## Fish & seafood
 | Food | Primary cues | Verification | Orientation |
 |---|---|---|---|
-| Fish fillet | Flesh turns from translucent to opaque; FLAKES under gentle fork pressure at the thickest part | 52–58°C (silkier low, safer high); flakes separate but still moist | 8–10 min per 2.5 cm thickness, any method |
+| Fish fillet | Opacity/flaking guide texture | **63°C ordinary-cooking minimum** unless an applicable official species-specific method is used | time varies by thickness/method |
 | Whole fish | Dorsal fin pulls out clean; eye fully white; flesh lifts off backbone | Knife to bone: flesh releases | 15–20 min steamed/baked per 500 g |
-| Shrimp | C-shape = done, O-shape (curled tight) = over; pink-opaque | Cut: no glassy center | 2–3 min — the fastest cliff-edge in cooking |
+| Shrimp | Curl is a texture clue only; overcurl often means overcooking | Use applicable official seafood endpoint/cues; do not treat C/O shape as safety proof | time varies |
 | Squid | EITHER 60–90 seconds (tender) OR 40+ min braised (tender again); everything between = rubber | Bite test | — |
 | Mussels | Shells open wide; discard any that stay shut | — | 4–6 min covered steam |
 | Scallops | Deep gold crust one side, translucent center-line remains | Barely-warm center = perfect | 90 s + 30 s |

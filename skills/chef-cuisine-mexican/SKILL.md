@@ -1,9 +1,12 @@
 ---
 name: chef-cuisine-mexican
-description: Mexican cuisine authority — nixtamalization and the corn foundation, the dried-chili flavor library (it is NOT about heat), salsa architecture (raw/cooked/table), moles demystified, taco-beyond-tacos repertoire, and honest home adaptation far from Mexico. Use whenever the user cooks Mexican food, mentions tortillas, salsa, mole, dried chilies, nixtamal, or wants real-deal Mexican flavor with local ingredients.
+description: >-
+  Mexican cuisine authority — nixtamalization and the corn foundation, the dried-chili flavor library (it is NOT about heat), salsa architecture (raw/cooked/table), moles demystified, taco-beyond-tacos repertoire, and honest home adaptation far from Mexico. Use whenever the user cooks Mexican food, mentions tortillas, salsa, mole, dried chilies, nixtamal, or wants real-deal Mexican flavor with local ingredients.
 ---
 
 # Chef Mexican Cuisine
+
+For full kernel-to-masa nixtamalization, read `references/nixtamal-method.md` and adapt that complete method rather than inventing an alkaline ratio.
 
 Mexican cuisine (UNESCO-listed, and it earned it) stands on three legs: nixtamalized corn, the dried-chili library, and salsa as a living sauce system. The core misunderstanding to kill on sight: Mexican food is about CHILI FLAVOR — fruity, smoky, raisiny, chocolatey — not about pain. Heat is one adjustable dial (`chef-flavor-balance`), flavor is the point. Taco format spec lives in `chef-world-classics`; sourcing far from Mexico → `chef-ingredient-localizer`.
 
@@ -11,7 +14,7 @@ Mexican cuisine (UNESCO-listed, and it earned it) stands on three legs: nixtamal
 
 - **What:** dried corn simmered and steeped in alkaline water (calcium hydroxide — cal/pickling lime), hulls slip off, then ground into masa.
 - **Why it is genius chemistry:** alkali frees bound niacin (prevented pellagra for millennia), unlocks amino acid availability, and transforms flavor/aroma into THE tortilla smell; it also makes the dough plastic enough to form. Corn flour ≠ masa: regular cornmeal never made a tortilla.
-- **Home reality tiers:** (1) **masa harina** (nixtamalized, dried, ground — Maseca et al.): 2 cups + ~1.5 cups warm water + salt, rest 15 min, ball, press between plastic sheets (a heavy pan or a book works — no tortilla press needed), dry hot skillet ~45 s / 30 s / 15 s till it puffs (the puff = benchmark). This is 90% of the real thing and absolutely worth it. (2) Full nixtamal from dried corn + cal — a beautiful weekend project, exact protocol: 1 kg corn, 15 g cal, water to cover, simmer 15 min, steep overnight, rub-rinse, grind. (3) No masa available: wheat tortillas are a legitimate northern-Mexican tradition (flour + fat + salt + warm water, rested) — not a defeat, a region change.
+- **Home reality tiers:** (1) **masa harina** (nixtamalized, dried, ground — Maseca et al.): 2 cups + ~1.5 cups warm water + salt, rest 15 min, ball, press between plastic sheets (a heavy pan or a book works — no tortilla press needed), dry hot skillet ~45 s / 30 s / 15 s till it puffs (the puff = benchmark). This is 90% of the real thing and absolutely worth it. (2) Full nixtamal from dried corn + food-grade cal — use `references/nixtamal-method.md` and give the complete sourced process. (3) No masa available: wheat tortillas are a legitimate northern-Mexican tradition (flour + fat + salt + warm water, rested) — not a defeat, a region change.
 
 ## The dried-chili library (flavor, catalogued)
 | Chili | Fresh form | Flavor | Heat | Use |

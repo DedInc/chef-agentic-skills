@@ -55,30 +55,28 @@ Unlike generic AI recipe responses, every skill in this repository is built on f
 
 ## ⚡ Quick Start
 
-Choose your path to avoid a **"Context Storm"** (overloading your agent with 37 expert voices at once).
+Choose your path to avoid a **"Context Storm"** (overloading your agent with 40 expert voices at once).
 
-### 🧭 Path A: The Head Chef (recommended)
-Install the **router**. It classifies any cooking task and pulls in ONLY the 2–5 skills that task actually needs.
+### 🧭 Path A: Full workspace + router (recommended for the complete system)
+Keep the repository in a workspace the agent can read. Start each culinary task from `AGENTS.md` and `skills/chef-router/SKILL.md`; the router then reads only the selected sibling skills/references.
 
-```bash
-npx skills add DedInc/chef-agentic-skills/skills/chef-router
-```
+Installing **only** the router directory does not make absent sibling directories available.
 
-### 🔪 Path B: The Specialist
-Need one specific capability (fix a bad recipe, cook a steak, plan a banquet)? Install just that Domain Skill.
+### 🔪 Path B: Surgical specialist
+For a deliberately narrow recurring job, install or expose just the domain skill you need and its referenced files.
 
 ```bash
 npx skills add DedInc/chef-agentic-skills/skills/chef-recipe-optimizer
 ```
 
-> [!WARNING]
-> **NEVER** install this repository with the `--all` flag. Loading 37 expert skills simultaneously creates a Context Storm: token bleed, conflicting expert instructions, and reasoning lag. The router exists precisely so this never has to happen — its hard law is **maximum 5 skills per task**.
+> [!NOTE]
+> Installing files and loading all skill bodies into one prompt are different things. The anti-context-storm rule is about **active context**: do not load all 40 skill bodies simultaneously. If your host can install the whole library while lazily loading selected skills, that is fine.
 
 ---
 
 ## 🧭 Chef Router — Your Head Chef
 
-The **chef-router** skill is the crown jewel of this repository: a dispatcher that reads the user's intent and assembles the minimal skill brigade for the job — so your agent never wanders through 37 skills to fry an egg.
+The **chef-router** is the dispatcher for the 40-skill library. It selects the smallest useful brigade; it does not magically install or load sibling skills that are unavailable to the host.
 
 ### How it routes
 
@@ -92,7 +90,7 @@ flowchart LR
     VERB -->|LEARN| L[training-progression]
     VERB -->|ADAPT| A[diet-* + ingredient-localizer]
     VERB -->|PRESERVE| PR[fermentation-preservation]
-    M --> LAW[Always-on: constraints-adaptation + food-safety]
+    M --> LAW[Shared contracts: constraints + safety when governing]
     F --> LAW
     J --> LAW
     P --> LAW
@@ -113,33 +111,35 @@ flowchart LR
 | "Carbonara but lactose-free for a diabetic" | `chef-world-classics` → `diet-restrictions-allergens` → `diet-medical-adaptation` |
 | "Can't find miso / masa / guanciale here" | `chef-ingredient-localizer` (declared-trade substitution) |
 | "Grade my dish like Michelin would" | `chef-culinary-inspector` |
+| "У меня СДВГ, распиши рис и мясо без параллельной суеты" | dish/domain owner → `chef-accessible-cooking` |
 
-**The Router's laws:** maximum 5 skills per chain • cuisine skill beats ingredient guide for cuisine-specific dishes • `chef-world-classics` wins for named icons (pizza, ramen, carbonara) • always-on layers are style contracts, not loaded documents.
+**The Router's laws:** maximum 5 skills per active route • cuisine skill beats a generic ingredient guide when it owns the method • `chef-world-classics` wins only when the named spec actually exists • shared contracts are not magically loaded documents.
 
 ---
 
-## 🛡️ The Always-On Layers
+## 🛡️ Shared Contracts
 
-Two skills are **default output contracts** — every recipe or plan from any skill obeys them automatically:
+Two skills define shared contracts. The recipe style should follow them, but exact safety tables must actually be read whenever they govern the task:
 
 | Layer | What it enforces |
 |:---|:---|
 | **`chef-constraints-adaptation`** | Doneness by CUES (look/hear/smell/touch) with timers as backup only • equipment reality (one burner, weak stove, no oven, tiny kitchen) • skill-level calibration from "total beginner who can't do anything" to confident cook • cliff-edge steps explicitly marked |
 | **`chef-food-safety`** | Internal temperatures in °C • cross-contamination walls • allergen protocol • danger-zone clock • storage tables |
 
-This is how "everyone can cook" stops being a slogan: the beginner version of every dish trades technique risk for time, never flavor for safety.
+This is how adaptation stays useful without pretending that style text can replace an actual safety check.
 
 ---
 
-## 🧩 The Skill Library — 37 Skills, 7 Layers
+## 🧩 The Skill Library — 40 Skills, 7 Layers
 
 <details>
-<summary><b>🧠 Core Engine (4 skills)</b></summary>
+<summary><b>🧠 Core Engine (5 skills)</b></summary>
 
 - **chef-recipe-developer**: The composer — builds complete recipes from any brief (craving, pantry, occasion) with salt-by-mass, structure, and the default layers wired in
 - **chef-recipe-optimizer**: The ruthless auditor — dissects broken internet recipes, finds missing steps, wrong ratios, lying timers, and rewrites them to work
 - **chef-flavor-balance**: The seven levers (salt, acid, fat, sweet, bitter, umami, heat) with live-repair tables for dishes going wrong mid-cook
-- **chef-culinary-inspector**: Triple-lens inspection — Michelin-style dish grading, health-inspector kitchen walkthrough, workflow efficiency audit — with max 3 prioritized fixes and re-inspection loops
+- **chef-culinary-inspector**: Triple-lens inspection — dish quality, safety and workflow — with prioritized fixes
+- **chef-accessible-cooking**: Attention-aware execution — ADHD/СДВГ, one-task-at-a-time scheduling, household measures, burner choreography and live stage-by-stage cooking without equating attention needs with low skill
 
 </details>
 
@@ -163,7 +163,7 @@ This is how "everyone can cook" stops being a slogan: the beginner version of ev
 - **chef-sauces-guide**: Mother sauces to pan sauces — emulsion science, reduction discipline, rescue tables
 - **chef-baking-doughs-guide**: Bread and dough fundamentals — hydration math, gluten development, fermentation schedules
 - **chef-pastry-confectionery**: Pastry precision — creams, chocolate tempering curves, sugar stages, lamination
-- **chef-fermentation-preservation**: Safe fermentation, pickling, curing and preserving with salt-percentage law and spoilage-vs-ferment forensics
+- **chef-fermentation-preservation**: Fermentation, pickling, curing and preserving with product-specific validated-process routing instead of a universal salt-safety law
 - **chef-equipment-gastrophysics**: Every appliance as a heat profile — air fryer, multicooker, induction, cast iron — plus the physics to exploit them
 
 </details>
@@ -198,8 +198,8 @@ Each cuisine is decoded as a **flavor grammar** (not a recipe pile): core formul
 <details>
 <summary><b>🩺 Diet & Nutrition (3 skills)</b></summary>
 
-- **diet-medical-adaptation**: Medical diet adaptation including the Pevzner system (Table No. 5 and siblings) — flavor-preserving compliance
-- **diet-goal-nutrition**: Fat loss and muscle gain that tastes like food, not punishment — protein math, satiety engineering
+- **diet-medical-adaptation**: Culinary adaptation of clinician/user-provided medical restrictions; Pevzner/table labels are treated as context, not an automatic prescription
+- **diet-goal-nutrition**: Goal-based meal math and practical planning using user-provided targets or clearly labelled rough estimates
 - **diet-restrictions-allergens**: Allergen-safe and restriction-safe cooking — substitution chains with declared trades, cross-contact protocol
 
 </details>
@@ -248,22 +248,22 @@ Knowledge MUST stay mechanism-true. If a ratio, temperature or safety threshold 
 Every skill in the library speaks the same language:
 
 - **Metric everywhere**, °C for all internal temperatures
-- **Salt ≈ 1–1.2% of mass** as the default seasoning baseline
+- **Salt ≈ 1–1.2% of mass** as a culinary starting point where appropriate, not a universal command
 - **Cue → verification → time-range**, in that order, always
 - **Benchmarks close every dish spec** — "you nailed it if…"
 - **Declared trades** — every substitution says what is gained and lost
-- **Beginner ramps** — one new mechanism per step, zero-risk entry version for every flagship dish
+- **Beginner ramps** — one new mechanism per step, lower-complexity entry paths without false guarantees
 - **Cross-references over duplication** — cuisines link into technique/sauce/spice skills instead of restating them
 
 ---
 
 ## 🧠 Context Management: The "Power of One" Rule
 
-Either use **`chef-router`** (which orchestrates the other 36 skills via references) OR install individual **Domain Skills**.
+Use **`chef-router`** when the full repository/workspace is available, or use individual **Domain Skills** for narrow recurring jobs. The router can only read skills that the host actually exposes.
 
 - **chef-router** is the orchestrator: dense but complete — use it when tasks vary
 - **Domain Skills** are surgical: fast, focused, self-contained — use them for one recurring job
-- **Never both en masse**: 37 simultaneous experts = metadata flood, instruction conflicts, reasoning lag
+- **Do not load all 40 bodies at once**: installation/storage can be broad; active context stays routed and bounded
 
 ---
 
@@ -271,10 +271,10 @@ Either use **`chef-router`** (which orchestrates the other 36 skills via referen
 
 | Metric | Value |
 |:---|:---|
-| **Total Skills** | 37 |
+| **Total Skills** | 40 |
 | **World Cuisine Grammars** | 8 (+1 bridge) |
-| **Reference Documents** | 24 |
-| **Markdown Files** | 62 |
+| **Reference Documents** | 26 |
+| **Markdown Files** | 71 |
 | **Words of Culinary Knowledge** | ~45,000 |
 | **Always-On Safety/Adaptation Layers** | 2 |
 | **Max Skills per Task (Router Law)** | 5 |
@@ -298,7 +298,7 @@ We welcome contributions from cooks, scientists and agents!
 
 ## 📜 License
 
-This project is licensed under the **MIT License** — see [LICENSE](LICENSE) for details.
+This project is licensed under the **MIT License** — see [LICENSE](LICENSE). Use is also subject to the project-level [DISCLAIMER](DISCLAIMER.md); safety source policy is in [SAFETY.md](SAFETY.md).
 
 Cook with it, ship products with it, feed people with it. Just keep the knowledge honest.
 

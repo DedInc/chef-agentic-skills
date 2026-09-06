@@ -1,6 +1,7 @@
 ---
 name: chef-meat-guide
-description: The complete meat authority — beef, pork, lamb, poultry, ground meat. Use whenever a dish involves meat in any form: choosing a cut, matching cut to cooking method, internal temperatures and doneness, salting/brining/marinating, resting, searing, braising, roasting, grinding, or diagnosing why meat came out tough, dry, or gray. Consult it even for simple questions like "how long to cook chicken thighs".
+description: >-
+  The complete meat authority — beef, pork, lamb, poultry, ground meat. Use whenever a dish involves meat in any form: choosing a cut, matching cut to cooking method, internal temperatures and doneness, salting/brining/marinating, resting, searing, braising, roasting, grinding, or diagnosing why meat came out tough, dry, or gray. Consult it even for simple questions like "how long to cook chicken thighs".
 ---
 
 # Chef Meat Guide
@@ -28,18 +29,13 @@ Mismatches are the #1 meat failure: braising a tenderloin makes cardboard; flash
 6. **Rest.** Steaks/chops 5–10 min, roasts 15–30 min, loosely tented. Cutting immediately dumps the juices on the board.
 7. **Slice against the grain**, especially flank/skirt/brisket — it halves perceived toughness.
 
-## Key internal temperatures (pull temps, before rest)
+## Key temperatures: separate quality from safety
 
-| Meat | Target |
-|---|---|
-| Beef steak rare / medium-rare / medium | 50–52 / 54–56 / 58–60°C |
-| Beef/lamb roasts (tender cuts) | same scale as steaks |
-| Pork chops/loin (modern, juicy) | 60–63°C (faint blush is correct and safe) |
-| Chicken breast | 63–65°C pull (rest carries to safe; USDA instant-kill is 74°C — 60–65°C held for minutes is equivalent) |
-| Chicken thigh/legs | 75–85°C — higher is BETTER (collagen melts, texture improves) |
-| Duck breast | 54–57°C (treated like steak) |
-| Ground meat (any) | 71°C+ — non-negotiable (surface bacteria mixed through) |
-| Braises (any species) | ignore temp — cook to fork-tender, typically 90–95°C for hours |
+For ordinary home safety endpoints, use `chef-food-safety`: poultry **74°C**; ground non-poultry meat **71°C**; ground poultry **74°C**; whole cuts of beef/pork/veal/lamb **63°C + 3 min rest**.
+
+Lower steak/duck or low-temperature targets are **culinary texture choices**, not interchangeable with those ordinary agency minima. If the user intentionally wants a lower-temperature or sous-vide process, state that distinction and use a complete applicable process rather than a generic timer. Do not pull chicken at 63–65°C and call carryover a universal safety method.
+
+For braises, safety is usually satisfied before the desired collagen texture; keep cooking until fork-tender.
 
 ## Method-selection quick logic
 

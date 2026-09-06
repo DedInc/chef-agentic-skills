@@ -1,6 +1,7 @@
 ---
 name: chef-ingredient-localizer
-description: Ingredient localization authority — finding, decoding, and substituting ingredients across markets and countries: what an exotic ingredient actually IS (function: salt/acid/umami/fat/texture/aroma), local equivalents at the bazaar or supermarket (CIS/Central Asia aware), name translation across languages, quality picking, and honest substitution with declared trade-offs. Use whenever a recipe calls for something unavailable, the user asks "чем заменить X" or "где найти X", or a world-cuisine skill needs a sourcing bridge.
+description: >-
+  Ingredient localization authority — finding, decoding, and substituting ingredients across markets and countries: what an exotic ingredient actually IS (function: salt/acid/umami/fat/texture/aroma), local equivalents at the bazaar or supermarket (CIS/Central Asia aware), name translation across languages, quality picking, and honest substitution with declared trade-offs. Use whenever a recipe calls for something unavailable, the user asks "чем заменить X" or "где найти X", or a world-cuisine skill needs a sourcing bridge.
 ---
 
 # Chef Ingredient Localizer

@@ -1,6 +1,7 @@
 ---
 name: chef-cuisine-french
-description: French classical cuisine authority — the technique canon that professional cooking is built on: mother sauces in context, stocks and fonds, sauté-deglaze-mount grammar, braises (bourguignon, coq au vin), confit, soufflés, omelets, bistro repertoire, and French discipline (mise en place, taste-season-taste). Use whenever the user cooks French food, mentions bistro classics, wants "restaurant technique", or asks why French cuisine is the foundation of culinary training.
+description: >-
+  French classical cuisine authority — the technique canon that professional cooking is built on: mother sauces in context, stocks and fonds, sauté-deglaze-mount grammar, braises (bourguignon, coq au vin), confit, soufflés, omelets, bistro repertoire, and French discipline (mise en place, taste-season-taste). Use whenever the user cooks French food, mentions bistro classics, wants "restaurant technique", or asks why French cuisine is the foundation of culinary training.
 ---
 
 # Chef French Cuisine
@@ -18,7 +19,7 @@ French cuisine is the OPERATING SYSTEM of Western professional cooking — culin
 ## The braise pantheon (forgiving = beginner-friendly luxury)
 - **Bœuf bourguignon:** beef chunks seared HARD in batches → mirepoix + tomato paste → red wine + stock → 160°C oven to fork-test (2.5–3.5 h) → pearl onions + mushrooms sautéed SEPARATELY folded in (soggy-mushroom prevention) → better tomorrow (event-planning's make-ahead star).
 - **Coq au vin:** same architecture, chicken thighs, shorter clock.
-- **Confit:** salt-cure → submerged in fat at 90–110°C for hours (oven or slow cooker — equipment guide) → crisped at service; keeps a week+ under its fat (`chef-fermentation-preservation` curing chapter).
+- **Confit:** salt-cure → submerged in fat at 90–110°C for hours (oven or slow cooker — equipment guide) → crisped at service; crisp at service. Treat the fat as part of the dish, not a universal preservation guarantee; storage belongs to `chef-fermentation-preservation`.
 
 ## The egg exams (French skill checks, home edition)
 - **French omelet:** hot pan, butter foaming-not-brown, constant small shakes+stirs, rolled pale and creamy — no color is the tradition; 90 seconds. THE technique interview dish for a reason: it's heat control distilled.

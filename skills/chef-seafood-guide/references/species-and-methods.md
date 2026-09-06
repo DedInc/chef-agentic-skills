@@ -1,5 +1,7 @@
 # Species → methods table
 
+Temperatures below 63°C in this table are **texture targets**, not the ordinary FoodSafety.gov safety endpoint. When serving fish below the ordinary endpoint, use `chef-food-safety` and an applicable intentional raw/undercooked/low-temperature process; do not present texture preference as a guarantee.
+
 ## Contents
 1. Finfish table
 2. Shellfish & cephalopods

@@ -43,7 +43,7 @@ Ratios: sugar = 1.5–2× whites by weight for structure; pavlova 2× + tsp star
 | Soft/hard crack | 132–154 | Toffee, brittle |
 | Light caramel | 160–170 | Sauces, crème caramel, nut brittle |
 | Dark caramel | 175–185 | Deep flavor, bitter edge; 190+ = burnt |
-**Wet vs dry method:** wet (sugar+30% water) = slower, safer, don't stir after boil, brush walls; dry = faster, swirl only, expert mode. **Caramel sauce:** caramel 170°C + warm cream carefully (it erupts) + butter + salt. **Safety:** sugar burns are vicious — no kids at the stove for this, bowl of ice water within reach.
+**Wet vs dry method:** wet (sugar+30% water) = slower, safer, don't stir after boil, brush walls; dry = faster, swirl only, expert mode. **Caramel sauce:** caramel 170°C + warm cream carefully (it erupts) + butter + salt. **Safety:** molten caramel sticks and splashes; keep skin clear, use a stable heatproof setup, and add liquids exactly as the method specifies. If a burn occurs, use appropriate burn first aid rather than treating ice as a universal remedy.
 
 ## 5. Mousse & entremets architecture
 Classic fruit mousse: purée 250 g + Italian meringue 120 g + whipped cream 200 g + gelatin 8 g (bloomed, melted into warm purée). Chocolate mousse (no gelatin): ganache base + folded cream (chocolate is the setter).

@@ -1,6 +1,7 @@
 ---
 name: chef-beverage-pairing
-description: Beverage and pairing authority — wine pairing and enogastronomy, beer, tea, coffee, non-alcoholic pairings, cocktails with food, and building a drinks plan for a meal or event. Use whenever the user asks what to drink with a dish, plans a dinner/banquet drinks list, wants wine basics without snobbery, needs non-alcoholic pairings that aren't just juice, or asks about cooking with wine/beer.
+description: >-
+  Beverage and pairing authority — wine pairing and enogastronomy, beer, tea, coffee, non-alcoholic pairings, cocktails with food, and building a drinks plan for a meal or event. Use whenever the user asks what to drink with a dish, plans a dinner/banquet drinks list, wants wine basics without snobbery, needs non-alcoholic pairings that aren't just juice, or asks about cooking with wine/beer.
 ---
 
 # Chef Beverage & Pairing

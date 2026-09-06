@@ -1,6 +1,7 @@
 ---
 name: chef-flavor-balance
-description: The flavor-architecture skill — salt, fat, acid, sweet, bitter, umami, heat, aroma, texture. Use whenever designing or fixing the TASTE of any dish: checking if a recipe will actually be delicious, balancing or rescuing a dish ("too salty", "too bland", "missing something"), choosing what goes with what, building pairings, or finalizing seasoning. Every recipe creation or audit should consult this skill.
+description: >-
+  The flavor-architecture skill — salt, fat, acid, sweet, bitter, umami, heat, aroma, texture. Use whenever designing or fixing the TASTE of any dish: checking if a recipe will actually be delicious, balancing or rescuing a dish ("too salty", "too bland", "missing something"), choosing what goes with what, building pairings, or finalizing seasoning. Every recipe creation or audit should consult this skill.
 ---
 
 # Chef Flavor Balance

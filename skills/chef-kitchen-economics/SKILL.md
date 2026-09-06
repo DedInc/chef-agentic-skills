@@ -1,6 +1,7 @@
 ---
 name: chef-kitchen-economics
-description: Kitchen economics authority — food cost engineering, cheap vs expensive ingredients and worthy swaps, budget meal planning, batch scaling math, shopping strategy, price-per-protein logic, and when premium is worth it. Use whenever the user mentions budget, says something is too expensive, wants to eat well for less, plans big-batch cooking, scales a recipe up/down, or asks whether a premium ingredient is worth the money.
+description: >-
+  Kitchen economics authority — food cost engineering, cheap vs expensive ingredients and worthy swaps, budget meal planning, batch scaling math, shopping strategy, price-per-protein logic, and when premium is worth it. Use whenever the user mentions budget, says something is too expensive, wants to eat well for less, plans big-batch cooking, scales a recipe up/down, or asks whether a premium ingredient is worth the money.
 ---
 
 # Chef Kitchen Economics

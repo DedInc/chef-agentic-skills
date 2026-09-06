@@ -76,4 +76,4 @@ Base brine: 100 ml vinegar (9% diluted to ~4–5%) + 100 ml water + 10 g salt + 
 - Red onion: 15 min minimum, transforms any rich dish.
 - Cucumber/radish/cabbage: 30 min–2 h.
 - Add-ins: dill, garlic, peppercorn, mustard seed, chili.
-Salt-only quick ferment direction: cabbage 2% salt by weight, massaged, pressed — sauerkraut in days.
+For fermented cabbage/sauerkraut, route to `chef-fermentation-preservation` and use a product-specific authoritative method. Do not infer safety from a 2% salt shorthand alone.

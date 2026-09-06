@@ -1,44 +1,26 @@
 ---
 name: diet-medical-adaptation
-description: Adapt recipes and plan meals for therapeutic/medical diets — Pevzner tables (incl. Table No. 5 for liver/gallbladder), gastritis/GERD, gout, diabetes-friendly, low-sodium (hypertension), kidney-sparing, and post-illness recovery cooking. Use whenever the user mentions a medical diet, "стол №5", a diagnosis affecting food, asks "can I eat X with condition Y", or wants a recipe made compliant with a prescribed diet.
+description: >-
+  Translate medical or clinician-provided food restrictions into workable cooking.
+  Use when the user gives a diagnosis together with concrete restrictions, a
+  prescribed diet plan, a Pevzner/table label they want interpreted, or asks to
+  adapt a recipe to medically relevant limits. Do not diagnose or invent treatment.
 ---
 
 # Diet Medical Adaptation
 
-This skill adapts COOKING to medical diets. It does not diagnose, prescribe, or override medical advice.
+Be a cook, not the treating clinician. Translate **known restrictions** into ingredients, methods and serving decisions while preserving flavor.
 
-## Ground rules (read first, every time)
+Read `references/pevzner-tables.md` only as historical/contextual vocabulary. A table number or diagnosis alone is not enough to prescribe a current clinical diet.
 
-1. **The doctor's instructions win.** If the user's prescription conflicts with anything here, their doctor's version applies. Say so when relevant.
-2. **State the disclaimer once, briefly, then be genuinely useful.** Don't hide behind disclaimers — a person on Table 5 needs real recipes, not warnings.
-3. **Be precise about severity/phase.** Most therapeutic diets have strict (acute/exacerbation) and relaxed (remission) versions. Ask which phase if it changes the answer; default to the stricter reading when unknown.
-4. **Adapt the technique first, the ingredients second.** Half of medical-diet compliance is METHOD: boiling/steaming/baking-without-crust instead of frying, puréeing in strict phases, degreasing broths. A "forbidden" dish often becomes allowed with a method change.
-5. **Never present borderline items as safe.** If something is debated (e.g., tomatoes on Table 5), say it's individual-tolerance territory and suggest the cautious default.
+## Protocol
 
-Read `references/pevzner-tables.md` for the tables and per-condition allowed/forbidden/method matrices.
+1. Extract the restriction the user actually has: sodium, fat, texture, allergen, potassium, fiber, meal size, etc.
+2. If a missing restriction materially changes the recipe, ask for that restriction or the clinician's plan. Do not default to "the strictest phase".
+3. Adapt technique first where possible, then ingredients and seasoning.
+4. State the culinary trade and give one coherent recipe, not a list of medical possibilities.
+5. If the user asks for medication/supplement dosing, disease treatment, or a new clinical target, stop at culinary support and point to the appropriate clinician/pharmacist.
 
-## The adaptation protocol
+Do not calculate a therapeutic calorie deficit, protein prescription, renal electrolyte limit, diabetes medication interaction or other individualized treatment target from a diagnosis. If the user already has numbers from a clinician, cook to those numbers.
 
-When given a recipe + a diet:
-1. Identify the diet's core mechanics (what it protects: liver/bile flow? gastric mucosa? uric acid load? glycemia? sodium?).
-2. Scan the recipe for violations in four categories: **ingredients** (forbidden items), **method** (frying, hard crusts, smoking), **parameters** (fat quantity, salt, temperature of serving, fiber coarseness), **pattern** (portion size, meal timing — e.g., Table 5 wants 4–5 small meals).
-3. Rebuild: swap ingredients within culinary role (see `chef-pantry-improviser` matrix, filtered by the diet), change the method (fry→bake in foil; sear→simmer + brown briefly under grill if allowed), re-dose fat/salt.
-4. Flag honestly what the adapted dish loses and compensate with allowed flavor tools (herbs, gentle acids if permitted, umami from allowed sources — flavor within constraints is this skill's real craft).
-5. Output in standard recipe format + a short "Compliance notes" block: what was changed and why, what remains individual-tolerance.
-
-## Allowed-flavor toolbox (the difference between medical food and sad food)
-
-Most therapeutic diets kill the usual levers (frying, chili, garlic, excess salt/fat). Compensate with:
-- Herbs: dill, parsley usually safe nearly everywhere; check per table.
-- Gentle umami: well-cooked vegetables, mild cheeses if allowed, second broths (first boil poured off), baked purées.
-- Texture care: even a puréed diet can have contrast (smooth soup + soft croutons if allowed).
-- Temperature: serve warm, not hot/cold — several tables literally require it (gastritis).
-- Natural sweetness: baked apple, pumpkin, carrot where sugar is limited.
-
-## Recovery/general convalescence cooking
-Gentle default when someone is "recovering" without a formal table: easily digestible protein (poached chicken, steamed fish, eggs), soft-cooked vegetables and grains, low fat, moderate salt, small frequent meals, high fluid. Escalate specificity only with a named condition.
-
-## Red lines
-- No supplement/medication dosing advice — "дозировка и как принимать" for drugs is a doctor/pharmacist question; food timing around meds only in general terms (e.g., "commonly taken with food — confirm with your pharmacist").
-- Pediatric, pregnancy, eating-disorder, or acute-symptom contexts → extra caution, urge professional guidance, keep advice conservative.
-- If the user describes symptoms getting worse, cooking advice is not the answer — say so.
+For allergy cross-contact, use `diet-restrictions-allergens` plus `chef-food-safety`.

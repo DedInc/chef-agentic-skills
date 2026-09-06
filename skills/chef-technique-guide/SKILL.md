@@ -1,13 +1,12 @@
 ---
 name: chef-technique-guide
-description: Core technique authority — heat management, searing, sautéing, roasting, braising, frying, poaching, steaming, stocks, knife work, and mise en place. Use whenever a recipe involves a cooking method that must be executed correctly, when the user asks "how do I sear/fry/roast/braise", when results are inconsistent (burnt outside raw inside, no crust, oily fried food), or when choosing which method fits the ingredient and time budget.
+description: >-
+  Core technique authority — heat management, searing, sautéing, roasting, braising, frying, poaching, steaming, stocks, knife work, and mise en place. Use whenever a recipe involves a cooking method that must be executed correctly, when the user asks "how do I sear/fry/roast/braise", when results are inconsistent (burnt outside raw inside, no crust, oily fried food), or when choosing which method fits the ingredient and time budget.
 ---
 
 # Chef Technique Guide
 
 Recipes are 20% ingredients and 80% execution. The same ingredient list produces garbage or greatness depending on heat control, pan discipline, and sequencing. This skill encodes the execution layer.
-
-Read `references/heat-and-methods.md` for per-method protocols, temperatures, and equipment notes.
 
 ## The heat model (internalize this, it explains everything)
 

@@ -9,12 +9,9 @@
 
 ---
 
-## 1. Target math (estimates — real intake is calibrated by weekly weight trend)
-- Maintenance estimate: bodyweight (kg) × 30–33 kcal (moderately active); sedentary × 26–28; very active × 35+.
-- Cut: maintenance − 15–25% (≈ −0.5% bodyweight/week is sustainable; bigger deficits = muscle + adherence losses).
-- Bulk: maintenance + 5–15% (≈ +0.25–0.5%/month lean-ish; more = fat).
-- Protein: 1.6–2.2 g/kg/day (cutting → upper end). Fat: 0.6–1 g/kg/day minimum. Carbs: the remainder — fuel training with them.
-- Calibration rule: 2 weeks of honest logging beats any formula; adjust by ±200 kcal based on the trend.
+## 1. Target handling
+
+Use user-provided calorie/macro targets as the default. If the user explicitly asks for a rough non-clinical planning estimate, explain that formulas are starting estimates affected by activity, body composition and tracking error; do not present them as treatment or a prescribed deficit. Medical conditions, pregnancy, eating-disorder context or clinician-directed diets route to the medical owner.
 
 ## 2. Protein sources (per 100 g RAW unless noted)
 | Source | Protein | Fat | kcal | Notes |

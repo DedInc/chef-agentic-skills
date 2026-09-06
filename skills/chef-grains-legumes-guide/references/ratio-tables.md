@@ -36,7 +36,7 @@ Altitude/pot caveat: wide pots and hard boils evaporate more — ratios assume a
 | Puy/black lentils | No | 25–30 min | Yes | Salads, warm sides |
 | Chickpeas | 8–12 h | 1–2 h (+ pinch of soda = creamier, hummus-grade) | Yes | Hummus, stews, roasting |
 | White/red beans | 8–12 h | 1–1.5 h | Yes | Soups, braises |
-| Kidney beans | 8–12 h | HARD BOIL 10 min, then 1–1.5 h | Yes | Chili; see safety |
+| Red kidney beans | >=5 h | Drain; fresh water; vigorous boil >=30 min, then continue until tender | Yes | Do not cook raw/soaked dry beans only in a slow cooker |
 | Split peas | Optional | 45–60 min | No | Pea soup |
 
 Quick-soak: boil 2 min, off heat 1 h, drain, cook fresh water. Canned legumes = fully legitimate; rinse, add at the end.

@@ -1,6 +1,7 @@
 ---
 name: chef-zero-waste
-description: Circular kitchen and zero-waste authority — using peels, stems, bones, brines, stale bread, wilting produce, sourdough discard, and leftovers; storage that prevents spoilage; and a triage system for "should I toss this?". Use whenever the user wants to reduce food waste, asks what to do with scraps/leftovers/stale bread, has produce about to turn, or wants a kitchen that wastes nothing by design.
+description: >-
+  Circular kitchen and zero-waste authority — using peels, stems, bones, brines, stale bread, wilting produce, sourdough discard, and leftovers; storage that prevents spoilage; and a triage system for "should I toss this?". Use whenever the user wants to reduce food waste, asks what to do with scraps/leftovers/stale bread, has produce about to turn, or wants a kitchen that wastes nothing by design.
 ---
 
 # Chef Zero-Waste (Circular Kitchen)

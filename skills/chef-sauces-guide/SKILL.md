@@ -1,6 +1,7 @@
 ---
 name: chef-sauces-guide
-description: Sauce authority — pan sauces, mother sauces, emulsions (mayo, hollandaise, vinaigrette), gravies, dressings, thickeners, and rescuing broken or thin sauces. Use whenever a dish needs a sauce or dressing, a recipe includes one, a sauce split/clumped/tastes flat, or the user wants to upgrade a plain protein or side with a sauce.
+description: >-
+  Sauce authority — pan sauces, mother sauces, emulsions (mayo, hollandaise, vinaigrette), gravies, dressings, thickeners, and rescuing broken or thin sauces. Use whenever a dish needs a sauce or dressing, a recipe includes one, a sauce split/clumped/tastes flat, or the user wants to upgrade a plain protein or side with a sauce.
 ---
 
 # Chef Sauces Guide

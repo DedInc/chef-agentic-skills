@@ -52,7 +52,7 @@
 - Coffee: with desserts match roast to darkness of dessert — espresso + dark chocolate, lighter roasts + fruit/caramel notes. Coffee with cheese is a sleeper hit (aged gouda + espresso).
 
 ## 4. Non-alcoholic builds (formulas)
-- **Shrub:** fruit 2 : vinegar 1 : sugar 1, macerate 24–48 h, strain, keeps weeks. Dilute 1:4 with soda. THE structured NA base.
+- **Shrub:** fruit 2 : vinegar 1 : sugar 1, macerate 24–48 h, strain, refrigerate; use a source/product-specific storage window rather than assuming weeks. Dilute about 1:4 with soda. THE structured NA base.
 - **Food-friendly spritz:** strong tea (cooled) + citrus + soda + tiny sugar; bitterness = structure.
 - **Verjus tonic:** verjus/unripe grape juice + tonic — wine-adjacent without cosplay.
 - **Kvass & fermented:** kvass with hearty Slavic food; kombucha (ginger/original) with fatty and fried; beet kvass with borscht = doubling down deliciously.

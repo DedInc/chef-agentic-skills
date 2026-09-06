@@ -1,6 +1,7 @@
 ---
 name: diet-goal-nutrition
-description: Goal-driven nutrition cooking — weight loss (cutting), muscle gain (bulking), maintenance, and high-protein cooking. Use whenever the user mentions calories, macros, protein targets, losing/gaining weight, "пп" (proper nutrition), meal prep for fitness goals, or wants recipes adjusted to fit a calorie or protein number.
+description: >-
+  Goal-driven nutrition cooking — weight loss (cutting), muscle gain (bulking), maintenance, and high-protein cooking. Use whenever the user mentions calories, macros, protein targets, losing/gaining weight, "пп" (proper nutrition), meal prep for fitness goals, or wants recipes adjusted to fit a calorie or protein number.
 ---
 
 # Diet Goal Nutrition
@@ -12,8 +13,8 @@ Read `references/macro-targets.md` for target math, per-ingredient macro tables,
 ## Core principles
 
 1. **Calories are the lever; macros are the fine-tuning; adherence is the whole game.** A recipe that fits macros but tastes like punishment will be abandoned by Thursday.
-2. **Protein anchors every goal:** cutting (preserves muscle + satiety), bulking (building material), maintenance (satiety). Practical anchor: 1.6–2.2 g/kg bodyweight/day, 25–45 g per main meal.
-3. **Weigh raw, log honestly.** Meat loses ~25–30% weight cooked; grains triple. State in every recipe whether grams are raw or cooked — this single ambiguity wrecks more diets than cheat days.
+2. **Protein can be a useful planning anchor**, but do not prescribe a personal target from body weight or a diagnosis unless the user explicitly asks for a rough non-clinical estimate. Prefer the target the user already follows.
+3. **State raw vs cooked basis.** For quick planning, meat cooked weight is often roughly 70–75% of raw and many cooked grains/pasta roughly 2.5–3x dry weight; label these as estimates, not exact conversion laws. Use actual cooked yield when precision matters.
 4. **Fat is the stealth variable:** every tablespoon of oil = ~120 kcal. Deficit cooking is largely the craft of flavor with less fat (below). Never zero fat — hormones, vitamins, and food that tastes like cardboard.
 5. **Don't medicalize:** this is fitness/everyday nutrition. Medical conditions → `diet-medical-adaptation`. Signs of disordered eating (fear foods, extreme restriction, guilt language) → gently flag, don't optimize the restriction.
 
@@ -39,4 +40,4 @@ Read `references/macro-targets.md` for target math, per-ingredient macro tables,
 - Prep components, not plates: 2 proteins + 2 grains + 3 vegetables + 2 sauces = 12+ distinct meals, not 5 identical boxes.
 
 ## Recipe output format addition
-For goal-nutrition recipes, append a per-serving block: kcal, protein/fat/carbs (state raw-vs-cooked basis). Round honestly; if estimating, say estimate ±10%.
+For goal-nutrition recipes, append per-serving kcal/protein/fat/carbs only when the needed ingredient data are available. State raw-vs-cooked basis and round honestly; do not invent decorative precision or a universal ±10% guarantee.

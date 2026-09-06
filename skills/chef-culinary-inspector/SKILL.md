@@ -1,6 +1,7 @@
 ---
 name: chef-culinary-inspector
-description: Culinary inspector and quality-audit authority — evaluates dishes, menus, kitchens, and cooking processes like a triple inspector: Michelin-style (taste, technique, consistency), health-inspector (safety compliance), and efficiency auditor (waste, cost, workflow). Produces graded verdicts with concrete fixes. Use whenever the user asks "evaluate/rate my dish/recipe/menu/kitchen", wants feedback on something they cooked, asks what went wrong, or wants a pre-event readiness check.
+description: >-
+  Culinary inspector and quality-audit authority — evaluates dishes, menus, kitchens, and cooking processes like a triple inspector: Michelin-style (taste, technique, consistency), health-inspector (safety compliance), and efficiency auditor (waste, cost, workflow). Produces graded verdicts with concrete fixes. Use whenever the user asks "evaluate/rate my dish/recipe/menu/kitchen", wants feedback on something they cooked, asks what went wrong, or wants a pre-event readiness check.
 ---
 
 # Chef Culinary Inspector

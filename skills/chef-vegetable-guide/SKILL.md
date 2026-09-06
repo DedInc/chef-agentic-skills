@@ -1,6 +1,7 @@
 ---
 name: chef-vegetable-guide
-description: Vegetable authority — the right method, temperature, and timing for every common vegetable, plus seasonality, prep, and rescue of mushy or bland results. Use whenever a dish contains vegetables in any role: sides, roasting, salads, soups, sautés, purees, pickling, or when the user asks why vegetables came out soggy, bitter, gray, or boring.
+description: >-
+  Vegetable authority — the right method, temperature, and timing for every common vegetable, plus seasonality, prep, and rescue of mushy or bland results. Use whenever a dish contains vegetables in any role: sides, roasting, salads, soups, sautés, purees, pickling, or when the user asks why vegetables came out soggy, bitter, gray, or boring.
 ---
 
 # Chef Vegetable Guide

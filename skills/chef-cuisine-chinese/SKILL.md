@@ -1,6 +1,7 @@
 ---
 name: chef-cuisine-chinese
-description: Chinese cuisine authority — the Eight Great Traditions (Sichuan, Cantonese, Shandong, Jiangsu, Zhejiang, Fujian, Hunan, Anhui), wok technique and wok hei at home, the flavor-base grammar (aromatics + fermented sauces), velveting, stir-fry architecture, dumplings, and braising red-style. Use whenever the user cooks Chinese food, mentions stir-fry/wok/вок, Sichuan/сычуанская, dim sum, or wants restaurant-Chinese results on a home stove.
+description: >-
+  Chinese cuisine authority — the Eight Great Traditions (Sichuan, Cantonese, Shandong, Jiangsu, Zhejiang, Fujian, Hunan, Anhui), wok technique and wok hei at home, the flavor-base grammar (aromatics + fermented sauces), velveting, stir-fry architecture, dumplings, and braising red-style. Use whenever the user cooks Chinese food, mentions stir-fry/wok/вок, Sichuan/сычуанская, dim sum, or wants restaurant-Chinese results on a home stove.
 ---
 
 # Chef Chinese Cuisine

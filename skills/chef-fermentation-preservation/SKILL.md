@@ -1,42 +1,46 @@
 ---
 name: chef-fermentation-preservation
-description: Fermentation, preservation, and aging authority — lacto-fermented vegetables (sauerkraut, kimchi, pickles), sourdough starters, kombucha, yogurt/kefir, quick pickles, canning safety, curing (gravlax, salt-cured yolks), confit preservation, and dry-aging concepts. Use whenever the user wants to ferment, pickle, can, cure, preserve a harvest, maintain a starter, or asks whether a ferment is safe (mold vs yeast, botulism concerns).
+description: >-
+  Fermentation, pickling, canning, curing and preservation authority. Use for
+  lacto-ferments, kombucha, yogurt/kefir, fridge pickles, shelf-stable canning,
+  garlic or herbs in oil, curing, aging, starter care, mold questions and any
+  request where storage safety depends on a validated preservation process.
 ---
 
 # Chef Fermentation & Preservation
 
-Fermentation is controlled spoilage: you create conditions where the microbes you WANT (lactobacillus, yeasts) win and the ones you don't can't survive. Every rule in this skill is about rigging that competition. Preservation adds the second discipline: making time an ingredient.
+Preservation is process control, not folklore. Salt, acid, temperature, oxygen, water activity and processing time matter in different combinations for different foods. There is no universal `2% = safe` law.
 
-Read `references/ferments-and-preserves.md` for formulas, timelines, and the safety decision table.
+Read `references/ferments-and-preserves.md` for the method classes and source policy.
 
-## The universal lacto-fermentation law
+## Method contract
 
-**Salt + submersion + time.**
-- Salt 2–2.5% of total weight (vegetables + water) — the corridor where lactobacillus thrives and pathogens don't. Below 1.5% risky, above 3% slow/harsh. WEIGH IT; use non-iodized salt.
-- Everything stays UNDER the brine. Air = mold. Weights, cabbage-leaf caps, zip-bags of brine — whatever works.
-- Temperature sets speed: 18–22°C ideal (sauerkraut 1–4 weeks); warmer = faster + softer + sourer; fridge ≈ pause button.
-- Vessel: glass/ceramic/food-grade plastic. Never reactive metal. Burp sealed jars daily (CO₂ is real — kimchi geysers are a rite of passage).
+For a safety-critical preservation request:
 
-**Safety triage (memorize):** white film that's flat and smells yeasty = kahm yeast, harmless, skim it. Fuzzy/colored (blue/black/pink) growth = mold — for high-acid ferments, opinions differ; the house rule here: discard, restart, cheap insurance. Slimy/rotten smell = failed, out. Properly sour smell + acidic taste = the system worked.
+1. Identify the exact product, batch, container, intended storage and equipment.
+2. Retrieve/read a matching current authoritative method when tools permit (NCHFP, extension service, public-health authority, or the specific appliance manufacturer).
+3. Preserve the method's critical proportions and processing conditions. Do not average two protocols or improvise a missing acid/salt/process value.
+4. Give the user the complete usable method yourself: quantities, order, checks, cooling/storage and discard criteria, plus the source.
+5. If the method does not match the user's ingredients/equipment, say exactly what is missing and offer the nearest safe alternative. Do not merely tell the user to "find a validated recipe".
 
-## The preservation decision tree
+## Fermentation
 
-| Goal | Method | Acid/safety anchor |
-|---|---|---|
-| Crunchy vegetables, days–weeks | Quick pickle (vinegar brine, fridge) | Vinegar ≥ stated ratio; no canning needed |
-| Live probiotic sour, weeks–months | Lacto-ferment + fridge | Salt %, submersion |
-| Shelf-stable at room temp | Water-bath canning — HIGH-ACID ONLY (pH<4.6: fruit, jams, vinegar pickles) | pH is the wall against botulism |
-| Low-acid shelf-stable (plain vegetables, meat, broth) | PRESSURE canning only — no shortcuts exist | Botulism doesn't announce itself; never water-bath these |
-| Fish/meat, days–weeks | Salt cure (gravlax), confit under fat | Salt %, refrigeration |
-| Deep flavor development | Aging: dry-age (controlled), miso/garum (long ferments) | Controlled environment or don't |
+Salt percentage is a recipe parameter, not a pathogen certificate. Submersion, temperature and time can matter, but visual/smell cues alone cannot prove a batch safe. If a bundled formula is not tied to a sufficiently applicable method, use it only as culinary orientation and fetch/choose a validated process before making a safety claim.
 
-**The botulism paragraph you must include when relevant:** garlic-in-oil at room temp, home-canned low-acid vegetables, and improvised meat canning are the classic vectors. Anaerobic + low-acid + room temp = the danger triangle. Refrigerate, acidify, or pressure-can — pick one. This is the one area where "бабушка всегда так делала" is not a safety argument.
+## Canning
 
-## Fermentation as a flavor tool (the chef angle)
+Use tested recipes and processing times. Water-bath and pressure-canning are not interchangeable. Low-acid foods commonly require pressure canning; exact time/pressure/altitude/container rules come from the selected tested recipe. A measured pH below a threshold is not by itself permission to invent a shelf-stable process.
 
-- Ferments are umami-acid bombs: kraut juice in dressings, kimchi in fried rice/stews, pickle brine in marinades (it's a seasoned acid), miso into sauces — chain with `chef-flavor-balance`.
-- Fermented + fatty is a law of pairing (kraut/pork, kimchi/pork belly, pickles/anything fried).
-- Aging concentrates: salt-cured yolks grate like parmesan; week-fermented hot sauce beats day-one; sourdough discard = pancakes/crackers (see `chef-zero-waste`).
+## Garlic or herbs in oil
 
-## Starter care (sourdough)
-Flour + water 1:1 by weight, feed daily at room temp until doubling reliably (5–10 days from scratch; bubbles day 2–3 are false spring — keep going). Maintenance: fridge + weekly feeding for home bakers. Ripe = doubled, domed, smells yogurt-tangy; float test as rough check. Hooch (gray liquid) = hungry, not dead; stir or pour off, feed. Starters are nearly unkillable except by heat and reactive-metal long contact.
+For home-prepared **non-acidified garlic in oil**, NCHFP guidance: refrigerate at **4°C/40°F or below for no more than 4 days**, or freeze for longer storage. Never keep it at room temperature. Do not assume a splash of lemon or vinegar creates a validated acidification process.
+
+## Curing, confit and raw seafood
+
+A fat cap, salt cure, `sushi-grade` label or home freezer step does not automatically create weeks of safe storage or make raw fish microbiologically safe. Use a product-specific method. Treat confit fat as part of the dish unless a validated preservation procedure says otherwise.
+
+## Starter care and flavor ferments
+
+Sourdough starter care can remain culinary and cue-driven because it is not a shelf-stable canning claim. For kombucha, kefir and other beverage/dairy ferments, separate quality troubleshooting from safety claims; mold or a failed process is a discard decision, not a tasting experiment.
+
+Project responsibility and source policy: `/DISCLAIMER.md`, `/SAFETY.md`.

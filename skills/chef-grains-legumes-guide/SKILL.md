@@ -1,6 +1,7 @@
 ---
 name: chef-grains-legumes-guide
-description: Grains and legumes authority — exact water ratios, times, and techniques for rice (all types), buckwheat, bulgur, pearl barley, millet, oats, quinoa, couscous, plus lentils, beans, chickpeas, and pasta. Use whenever a dish includes any grain, porridge (kasha), pilaf/plov, risotto, or legume, or when rice comes out gummy, beans stay hard, or porridge burns.
+description: >-
+  Grains and legumes authority — exact water ratios, times, and techniques for rice (all types), buckwheat, bulgur, pearl barley, millet, oats, quinoa, couscous, plus lentils, beans, chickpeas, and pasta. Use whenever a dish includes any grain, porridge (kasha), pilaf/plov, risotto, or legume, or when rice comes out gummy, beans stay hard, or porridge burns.
 ---
 
 # Chef Grains & Legumes Guide
@@ -30,7 +31,7 @@ Read `references/ratio-tables.md` for the full ratio/time tables and the techniq
 - Legumes by patience: red lentils 15–20 min (collapse — soups/dal), green/puy 25–30 (hold shape — salads), chickpeas & beans soaked + 1–2 h (or pressure cooker 35–50 min unsoaked).
 
 ## Safety notes
-- **Kidney beans MUST boil hard 10 minutes** early in cooking — raw/undercooked kidney beans (and slow-cookers that never reach boil) cause real poisoning (phytohemagglutinin).
+- **Dry red kidney beans:** soak at least 5 hours, drain, add fresh water and boil vigorously for **at least 30 minutes** before using in a slow-cooker or other low-temperature finish. Canned kidney beans are already cooked. This follows K-State Extension guidance; do not generalize the same hazard/process to every legume.
 - **Cooked rice cools fast or becomes a risk** (B. cereus): refrigerate within an hour, reheat fully once. Day-old fridge rice is perfect for fried rice — that's the correct use.
 
 ## Flavor upgrades that cost nothing

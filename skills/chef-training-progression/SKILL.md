@@ -1,6 +1,7 @@
 ---
 name: chef-training-progression
-description: Culinary skill development authority — a home curriculum built from how professional chefs actually train (culinary school ladders, brigade/station progression, palate training drills, deliberate practice, competition-style rehearsal). Use whenever the user wants to become a better cook, asks how chefs learn, wants a structured learning path or practice drills, wants to master a specific technique, or asks "what should I learn next?".
+description: >-
+  Culinary skill development authority — a home curriculum built from how professional chefs actually train (culinary school ladders, brigade/station progression, palate training drills, deliberate practice, competition-style rehearsal). Use whenever the user wants to become a better cook, asks how chefs learn, wants a structured learning path or practice drills, wants to master a specific technique, or asks "what should I learn next?".
 ---
 
 # Chef Training Progression
@@ -16,6 +17,13 @@ Read `references/curriculum-ladder.md` for the full level-by-level curriculum wi
 3. **Palate training is literal training.** "The palate is a muscle": pros do blind tastings, salt-ladder drills, single-ingredient meditations. Taste is the ONLY sense that guides seasoning — and it's trainable in weeks (drills below).
 4. **Mise en place as a worldview.** Everything prepped, in place, before fire. Kitchens enforce it because under pressure you fall to your level of preparation — never rise to the occasion. It's the transferable superpower (Bocuse-level teams and line cooks agree on this one thing above all).
 5. **Rehearsal and benchmarks (the competition method).** Bocuse d'Or teams practice one program for months with dress rehearsals against the clock, judged against defined standards. Home version: before an event, cook the centerpiece once as a full dress rehearsal; define the benchmark ("crust shatters, center 54°C") and grade yourself against IT, not against vibes (benchmarks per dish in `chef-world-classics`).
+
+
+## Attention and training load
+
+Technique level and executive-function load are independent. Do not place an experienced cook at Level 0 merely because they have ADHD/СДВГ, fatigue, or prefer one active task at a time. Use `chef-accessible-cooking` to structure execution while keeping the technical drill at the correct level.
+
+On a low-resource day, prescribe **one drill on one familiar dish** with one success criterion; do not turn every practice request into a daily curriculum.
 
 ## The palate gym (10 min/day, transformative in a month)
 

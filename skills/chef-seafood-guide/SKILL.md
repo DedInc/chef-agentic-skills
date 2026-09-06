@@ -1,6 +1,7 @@
 ---
 name: chef-seafood-guide
-description: Fish and seafood authority — species selection, freshness checks, doneness, and method matching for fillets, whole fish, shrimp, squid, mussels, and canned fish. Use whenever a dish involves anything from the water: cooking or buying fish, fixing rubbery shrimp or dry salmon, choosing fish for soup/baking/frying, or handling frozen seafood correctly.
+description: >-
+  Fish and seafood authority — species selection, freshness checks, doneness, and method matching for fillets, whole fish, shrimp, squid, mussels, and canned fish. Use whenever a dish involves anything from the water: cooking or buying fish, fixing rubbery shrimp or dry salmon, choosing fish for soup/baking/frying, or handling frozen seafood correctly.
 ---
 
 # Chef Seafood Guide
@@ -11,13 +12,13 @@ Read `references/species-and-methods.md` for the species → method tables.
 
 ## Universal rules
 
-1. **Doneness = 50–60°C internal** for most fish (flakes but still glossy inside). Salmon is best 50–52°C; white fish 55–60°C. "Cook until opaque throughout" produces dry fish — pull when the center is *just* turning.
+1. **Separate texture from safety.** For ordinary home cooking, `chef-food-safety` uses **63°C** for fin fish. Lower temperatures such as 50–55°C are texture preferences/intentional undercooking or low-temperature methods and must not be described as the ordinary safety endpoint.
 2. **Dry the surface obsessively.** Skin-on fillets: pat dry, salt 10–15 min before, pat dry again. Wet skin never crisps and always sticks.
 3. **Hot pan, patience, skin-side down 80% of the time.** Press gently first 20 s to prevent curling; flip only when skin releases by itself; finish flesh-side seconds only.
 4. **Salt timing:** fish is thin — 15–30 min pre-salt is enough (0.8–1%). Longer starts curing it (fine if intended).
 5. **Frozen ≠ inferior.** Properly flash-frozen fish beats "fresh" that traveled 5 days. Thaw overnight in the fridge, never in warm water; quick method: sealed bag in cold water 30–60 min.
 6. **Acid finishes, doesn't cook** (unless ceviche is the goal): lemon at the table, not in the pan for 10 minutes.
-7. **Shellfish timing is in seconds:** shrimp are done when they curl to a loose "C" (tight "O" = overcooked); squid: EITHER <90 seconds OR >45 minutes braised — the middle is rubber; mussels: open = done, unopened after cooking = discard.
+7. **Shellfish texture moves fast:** shrimp curl can warn about overcooking, but C/O shape is not a safety test. Squid texture often works either very fast or long-braised. Use applicable seafood safety guidance for the actual endpoint.
 
 ## Freshness checks (whole fish)
 - Eyes: clear, convex. Cloudy/sunken = old.

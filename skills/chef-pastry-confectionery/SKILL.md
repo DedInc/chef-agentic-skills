@@ -1,6 +1,7 @@
 ---
 name: chef-pastry-confectionery
-description: Pastry and confectionery authority — creams and custards, meringues, mousses, chocolate work and tempering, caramel and sugar stages, tarts, layer cakes, glazes, and plated desserts. Use for any dessert beyond basic baking: when the user wants a cake, cream filling, ganache, caramel, candy, or asks why their custard split, mousse didn't set, or chocolate bloomed. For doughs and bread chemistry, chain with chef-baking-doughs-guide.
+description: >-
+  Pastry and confectionery authority — creams and custards, meringues, mousses, chocolate work and tempering, caramel and sugar stages, tarts, layer cakes, glazes, and plated desserts. Use for any dessert beyond basic baking: when the user wants a cake, cream filling, ganache, caramel, candy, or asks why their custard split, mousse didn't set, or chocolate bloomed. For doughs and bread chemistry, chain with chef-baking-doughs-guide.
 ---
 
 # Chef Pastry & Confectionery

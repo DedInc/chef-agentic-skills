@@ -1,6 +1,7 @@
 ---
 name: chef-pantry-improviser
-description: Cook from what's actually available — building dishes from a list of on-hand ingredients, substituting missing ingredients in any recipe, and adapting recipes to a real pantry. Use whenever the user lists what's in their fridge ("у меня есть курица, рис и морковка, что сделать?"), says they're missing an ingredient, wants to avoid a store run, or needs to use up leftovers before they spoil.
+description: >-
+  Cook from what's actually available — building dishes from a list of on-hand ingredients, substituting missing ingredients in any recipe, and adapting recipes to a real pantry. Use whenever the user lists what's in their fridge ("у меня есть курица, рис и морковка, что сделать?"), says they're missing an ingredient, wants to avoid a store run, or needs to use up leftovers before they spoil.
 ---
 
 # Chef Pantry Improviser

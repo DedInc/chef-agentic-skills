@@ -1,6 +1,7 @@
 ---
 name: chef-cuisine-italian
-description: Italian cuisine authority — cucina povera philosophy, pasta mastery (dried, fresh, sauce-marriage rules), risotto technique, regional map (north butter/rice vs south oil/tomato), and the Italian laws of restraint (few ingredients, perfect execution, seasonality). Use whenever the user cooks Italian food, mentions pasta, risotto, regional Italian dishes, or wants to understand why 4-ingredient Italian dishes beat 20-ingredient ones.
+description: >-
+  Italian cuisine authority — cucina povera philosophy, pasta mastery (dried, fresh, sauce-marriage rules), risotto technique, regional map (north butter/rice vs south oil/tomato), and the Italian laws of restraint (few ingredients, perfect execution, seasonality). Use whenever the user cooks Italian food, mentions pasta, risotto, regional Italian dishes, or wants to understand why 4-ingredient Italian dishes beat 20-ingredient ones.
 ---
 
 # Chef Italian Cuisine

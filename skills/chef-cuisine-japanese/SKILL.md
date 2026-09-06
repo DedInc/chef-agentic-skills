@@ -1,6 +1,7 @@
 ---
 name: chef-cuisine-japanese
-description: Japanese cuisine authority — precision, umami science, dashi as the master stock, the sho-yu/miso/mirin seasoning system, rice discipline, donburi/noodle/izakaya home repertoire, and the Japanese aesthetic of restraint (five colors, five methods, seasonality). Use whenever the user cooks Japanese food, mentions dashi, miso, teriyaki, donburi, tempura, bento, or wants to understand umami deeply.
+description: >-
+  Japanese cuisine authority — precision, umami science, dashi as the master stock, the sho-yu/miso/mirin seasoning system, rice discipline, donburi/noodle/izakaya home repertoire, and the Japanese aesthetic of restraint (five colors, five methods, seasonality). Use whenever the user cooks Japanese food, mentions dashi, miso, teriyaki, donburi, tempura, bento, or wants to understand umami deeply.
 ---
 
 # Chef Japanese Cuisine

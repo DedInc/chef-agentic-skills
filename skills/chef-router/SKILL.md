@@ -1,64 +1,76 @@
 ---
 name: chef-router
-description: THE ENTRY POINT for the entire chef skillset — routes any cooking task to the minimal set of skills actually needed, instead of loading everything. Use FIRST for every cooking-related request: it classifies the task (make/fix/plan/learn/judge/adapt), selects the 2–5 relevant skills, applies the two always-on layers, and defines the output shape. If unsure which chef skill applies — this one.
+description: >-
+  Entry point for the Chef Agentic Skills library. Use first for general cooking,
+  recipe creation or repair, meal planning, learning, adaptation, preservation,
+  food-safety questions, and any request where several chef skills could apply.
+  Route to the smallest useful chain and keep attention, experience, equipment
+  and measurement needs separate.
 ---
 
 # Chef Router
 
-28+ skills is a library, not a checklist. Loading everything for a weeknight dinner burns context and drowns the answer. The router's job: classify → select the MINIMAL chain → execute → stop. Never load a skill "just in case"; every skill in the chain must change the output.
+The library is a brigade, not a checklist. Classify -> select -> read -> cook. Every selected skill must change the result.
 
-## Always-on layers (never skipped, never "routed to")
-- **`chef-constraints-adaptation`** — every recipe output: cues+verification+timer-ranges, equipment fit, skill-level calibration, cliff-edge marks.
-- **`chef-food-safety`** — silently applied: temps, cross-contamination, storage notes; surfaces loudly only when the task touches risk (raw fish, canning, vulnerable eaters, buffets).
-These two are baked into output style, not separate consultations.
+## Shared contracts
 
-## Step 1 — Classify the task (pick ONE primary verb)
-| Verb | Signal phrases | Primary skill |
+- `chef-constraints-adaptation` defines cue-first, equipment-aware recipe writing. Read it when execution detail or equipment adaptation matters.
+- `chef-food-safety` owns safety controls. **Read it when a safety number/process governs the answer**; do not treat an "always-on" label as if an unloaded table were already in context.
+- `chef-accessible-cooking` is an explicit execution modifier for ADHD/СДВГ, fatigue, overwhelm, one-thing-at-a-time workflows, household measures, burner choreography or live stage-by-stage help. It counts as one routed skill and does not imply beginner technique.
+
+## Step 1 — Primary verb
+
+| Verb | Purpose | Usual lead |
 |---|---|---|
-| **MAKE** (cook something) | "how to cook", "recipe for", "что приготовить" | `chef-recipe-developer` |
-| **FIX** (audit/repair) | "found a recipe, check it", "why did it fail", "получилась фигня" | `chef-recipe-optimizer` (recipe) / `chef-flavor-balance` (live dish) |
-| **JUDGE** (evaluate) | "rate my", "оцени", "feedback on what I cooked" | `chef-culinary-inspector` |
-| **PLAN** (event/menu/prep) | "dinner for 8", "банкет", "meal prep week" | `chef-menu-event-planning` (event) / `diet-goal-nutrition` (prep) |
-| **LEARN** (skill-building) | "teach me", "хочу научиться", "what next" | `chef-training-progression` |
-| **ADAPT** (constraints/diet/substitute) | "одна конфорка", "чем заменить", "без глютена", "стол №5" | constraints / localizer / diet-* respectively |
-| **PRESERVE** | "закатать", "ferment", "что делать с урожаем" | `chef-fermentation-preservation` |
+| MAKE | create/cook a dish | named dish/cuisine skill, or `chef-recipe-developer` |
+| FIX | rescue/audit | `chef-recipe-optimizer`, `chef-sauces-guide` or `chef-flavor-balance` |
+| JUDGE | evaluate | `chef-culinary-inspector` |
+| PLAN | menu/event/meal prep | `chef-menu-event-planning` or `diet-goal-nutrition` |
+| LEARN | build skill | `chef-training-progression` |
+| ADAPT | fit equipment/diet/substitution/execution | relevant owner |
+| PRESERVE | ferment/pickle/can/cure | `chef-fermentation-preservation` |
 
-## Step 2 — Attach modifiers (only those present in the request)
-| Modifier detected | Add |
+## Step 2 — Material modifiers
+
+| Signal | Add only when it changes the answer |
 |---|---|
-| Named cuisine (китайское, паста, карри, тако...) | The ONE cuisine skill: chinese / japanese / french / italian / mexican / german / silkroad / indian |
-| Iconic named dish (pizza, sushi, plov, carbonara...) | `chef-world-classics` (it may then pull its cuisine skill — max one) |
-| Main ingredient is the question ("что сделать с говядиной/рыбой/нутом") | The ONE ingredient guide: meat / seafood / vegetable / grains-legumes |
-| Technique is the question ("как тушить/жарить/на пару") | `chef-technique-guide` OR `chef-gentle-methods-guide` (steam/boil/poach) — not both |
-| Sauce trouble or sauce-centric | `chef-sauces-guide` |
-| Baking/dough/dessert | `chef-baking-doughs-guide` (bread/dough) OR `chef-pastry-confectionery` (dessert/cream/chocolate) |
-| Spices/blends/"какие специи" | `chef-spice-guide` |
-| Appliance-specific (аэрогриль, мультиварка, су-вид) | `chef-equipment-gastrophysics` |
-| Budget mentioned ("дешево", "что дорого") | `chef-kitchen-economics` |
-| Leftovers/scraps ("куда деть", "осталось") | `chef-zero-waste` |
-| "Из того что есть" / random pantry | `chef-pantry-improviser` |
-| Unavailable ingredient / "где найти" | `chef-ingredient-localizer` |
-| Kids at the table / picky / sensory | `chef-kids-sensory` |
-| Diet flag (стол №5, похудение, аллергия, веган) | The ONE diet-* skill (allergen severity → also food-safety surfaces) |
-| Drinks asked | `chef-beverage-pairing` |
+| iconic named dish with an actual bundled spec | `chef-world-classics` |
+| Chinese/Japanese/French/Italian/Mexican/German/Indian/Silk Road context | one cuisine skill |
+| meat / seafood / vegetables / grains-legumes as the main technical question | one ingredient guide |
+| sauce failure | `chef-sauces-guide` |
+| bread/dough | `chef-baking-doughs-guide` |
+| pastry/chocolate/sugar | `chef-pastry-confectionery` |
+| spices/blends/dosing | `chef-spice-guide` |
+| appliance conversion | `chef-equipment-gastrophysics` |
+| pantry improvisation | `chef-pantry-improviser` |
+| unavailable ingredient | `chef-ingredient-localizer` |
+| budget | `chef-kitchen-economics` |
+| leftovers/scraps | `chef-zero-waste` |
+| children/picky or food-sensory eating | `chef-kids-sensory` |
+| allergy/restriction | one matching `diet-*` owner; add safety when cross-contact matters |
+| ADHD/СДВГ, low focus, fatigue, one thing at a time, can't estimate by eye, household measures, burner-by-burner or explicit beginner execution help | `chef-accessible-cooking`; preserve the cook's actual technique level |
 
-## Step 3 — Chain-size discipline
-- **Target: 2–4 skills; hard ceiling: 5** (+ the two always-on layers). If the selection exceeds 5, the task is really 2 tasks — split and say so.
-- Cuisine skill and world-classics overlap? The named-dish spec wins; cuisine skill only if the user wants the surrounding system.
-- Ingredient guide and cuisine skill both matched? Cuisine leads, ingredient guide consulted only for the failure-table/temps.
-- Nothing matched? Default chain: developer + flavor-balance. Never route to zero.
+Negative triggers: an ADHD question unrelated to cooking is outside this library; a historical mention of ADHD does not force verbose execution for "what is cumin?"; "short answer" stays short. Adult attention support does not route to the kids skill unless food-sensory/child context is actually present.
 
-## Worked examples
-| Request | Chain (+ always-on) |
+## Step 3 — Chain discipline
+
+Target **1–4 skills**, hard ceiling **5 per active route**. Complex projects may use separate bounded waves; do not create a 12-skill simultaneous context.
+
+`chef-world-classics` wins only when it contains the named dish. A famous name is not proof that a spec exists. A cuisine skill usually beats a generic ingredient guide for cuisine-specific method; add the guide only for a missing hard number/failure mode. For live rescue, speed wins: one repair skill can be enough.
+
+## Examples
+
+| Request | Chain |
 |---|---|
-| "Плов на одной слабой конфорке" | world-classics (plov spec) → done. Constraints layer handles the burner — no extra skills |
-| "Нашел рецепт карбонары со сливками, глянь" | optimizer + world-classics benchmark. NOT the whole Italian skill |
-| "Ужин на 8 человек, один веган, бюджет жмет" | menu-event-planning + diet-restrictions + kitchen-economics (= 3, at ceiling comfort) |
-| "Что сделать из курицы по-китайски?" | cuisine-chinese leads (velveting, sauce formulas); meat-guide NOT loaded (chicken basics are inside the cuisine flow) |
-| "Суп получился плоский, что делать ПРЯМО СЕЙЧАС" | flavor-balance repair table ONLY — speed matters, one skill |
-| "Хочу научиться готовить с нуля, я криворукий" | training-progression (Level 0 ramp); constraints layer sets beginner calibration everywhere |
-| "Оцени мой вчерашний борщ и кухню заодно" | culinary-inspector (it routes findings itself) |
-| "Закатать помидоры + что делать с ботвой" | fermentation-preservation + zero-waste (2 tasks, 2 skills, one answer) |
+| "Курица по-китайски, СДВГ, без параллельной суеты" | `chef-cuisine-chinese` + `chef-accessible-cooking`; add safety if a chicken endpoint is needed |
+| "Придумай мясо с рисом, новичок, нужны ложки и конфорки" | `chef-recipe-developer` + `chef-meat-guide` + `chef-grains-legumes-guide` + `chef-accessible-cooking` |
+| "Я опытный повар с СДВГ, распиши порядок карбонары" | `chef-world-classics` + `chef-accessible-cooking`; no knife kindergarten |
+| "Сметана сворачивается прямо сейчас" | `chef-sauces-guide`; immediate rescue first |
+| "Какие специи к нуту?" | `chef-spice-guide` |
+| "Можно ли этот рис есть завтра вечером?" | `chef-food-safety` |
 
-## Output shape (set by the verb)
-MAKE → recipe with the developer's default contract. FIX → findings ranked by impact + corrected version. JUDGE → inspector's verdict format. PLAN → menu + timeline + shopping list. LEARN → current-level diagnosis + next drill. ADAPT → the adapted artifact + declared trades. One shape per answer; do not stack shapes unless asked.
+## Output shape
+
+MAKE -> executable recipe. FIX -> immediate cause/fix, full audit only if requested. JUDGE -> verdict + prioritized fixes. PLAN -> plan/timeline. LEARN -> next drill. ADAPT -> adapted artifact + tradeoffs. PRESERVE -> complete controlled method + source/safety gates.
+
+Do not stack audit prose, legal boilerplate and a recipe unless the user asks. Project-level responsibility is in `/DISCLAIMER.md`; local safety warnings still appear exactly where they change an action.

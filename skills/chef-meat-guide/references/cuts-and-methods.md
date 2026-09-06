@@ -51,8 +51,8 @@ Lamb fat (tallow) congeals below ~40°C — serve lamb HOT, on warm plates, with
 ## 4. Chicken
 | Part | Best methods | Temps/notes |
 |---|---|---|
-| Breast | Gentle: poach, quick sear + finish low, sous-vide style | 63–65°C pull; brine or wet-cure helps; pound even thickness |
-| Thigh (boneless) | Everything: sear, roast, braise, grill, curry | 75–85°C; nearly impossible to ruin; the default choice for flavor |
+| Breast | Gentle poach, sear + finish, roast | **74°C ordinary home safety endpoint**; lower-temperature cooking requires a complete applicable process |
+| Thigh (boneless) | Everything: sear, roast, braise, grill, curry | **>=74°C safety**; 75–85°C can improve collagen texture |
 | Whole legs | Roast 200°C ~40 min, braise, confit | Skin crisps at high heat, meat forgives |
 | Wings | Roast hot 220°C / fry | Dry + baking-powder dusting (1 tsp/kg) = crisper skin |
 | Whole bird | Spatchcock + 220°C ~45 min beats trussed roasting | Breast and leg finish together when flattened |
@@ -68,7 +68,7 @@ Lamb fat (tallow) congeals below ~40°C — serve lamb HOT, on warm plates, with
 - Fat %: burgers 20–25%; meatballs 15–20%; sauces (bolognese-style) 15%+. Lean grind = dry everything.
 - Salt TIMING defines texture: salt mixed in and rested → myosin binds → springy/sausagey. For burgers salt only the surface at cook time. For kotlety/meatballs a moderate pre-salt is fine; panade (bread + milk, ~15% of mass) keeps them tender.
 - Never overmix; mix until just combined, cold hands/cold meat.
-- Ground meat is ALWAYS cooked through (71°C+): grinding distributes surface bacteria.
+- Ground non-poultry meat: 71°C ordinary safety endpoint. Ground poultry: 74°C. Use `chef-food-safety` for scope and current guidance.
 
 ## 7. Braising master pattern (works for every collagen cut, any species)
 1. Salt meat ahead; cube large (3–4 cm) or keep whole.

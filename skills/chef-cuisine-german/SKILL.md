@@ -1,6 +1,7 @@
 ---
 name: chef-cuisine-german
-description: German and Central European cuisine authority — braising and roasting culture (Braten, Rouladen, Schweinshaxe), the potato canon, bread and pretzel craft, sausage literacy, fermentation heritage (sauerkraut done right), sweet-sour balance, and Kaffee und Kuchen baking. Use whenever the user cooks German/Austrian/Central European food, mentions schnitzel, spätzle, sauerkraut, pretzels, strudel, or hearty cold-weather cooking generally.
+description: >-
+  German and Central European cuisine authority — braising and roasting culture (Braten, Rouladen, Schweinshaxe), the potato canon, bread and pretzel craft, sausage literacy, fermentation heritage (sauerkraut done right), sweet-sour balance, and Kaffee und Kuchen baking. Use whenever the user cooks German/Austrian/Central European food, mentions schnitzel, spätzle, sauerkraut, pretzels, strudel, or hearty cold-weather cooking generally.
 ---
 
 # Chef German Cuisine
@@ -35,7 +36,7 @@ Spätzle: 250 g flour + 3 eggs + about 100 ml water + salt, beaten to a slow-rib
 - **Kaffee und Kuchen** (the institution): Apfelkuchen, Streuselkuchen, cheesecake (Quark-based, lighter than NY), Schwarzwälder torte as the event boss; strudel — pulled dough is expert-tier, honest filo substitute is accepted home practice (declare the trade). Pastry mechanics live in `chef-pastry-confectionery`.
 
 ## Ferment & preserve heritage
-Sauerkraut is German ground zero for `chef-fermentation-preservation` (2% salt law) — but COOKING it properly is the forgotten skill: rinse lightly if very sharp, braise with onion, apple, juniper, splash of wine or broth, 30–45 min gentle = silky sweet-sour, nothing like the raw pile. Rotkohl (braised red cabbage + apple + vinegar + clove) = the Christmas sibling. Quick-pickles (Senfgurken), preserved plums for meat — the German pantry is a preservation calendar.
+Sauerkraut is German ground zero for `chef-fermentation-preservation` (use a product-specific fermentation method; salt percentage is not a universal safety certificate) — but COOKING it properly is the forgotten skill: rinse lightly if very sharp, braise with onion, apple, juniper, splash of wine or broth, 30–45 min gentle = silky sweet-sour, nothing like the raw pile. Rotkohl (braised red cabbage + apple + vinegar + clove) = the Christmas sibling. Quick-pickles (Senfgurken), preserved plums for meat — the German pantry is a preservation calendar.
 
 ## Beginner ramp
 (1) Bratkartoffeln + fried egg → (2) spätzle → (3) schnitzel discipline → (4) one braise (Rouladen or braised kraut + sausage) → (5) Apfelkuchen → (6) pretzel chemistry day. Hearty ≠ hard: German cuisine is the most beginner-forgiving of the European canon because braises and potatoes forgive everything (`chef-constraints-adaptation` weak-stove friendly: nearly the entire canon runs on low heat).

@@ -1,6 +1,7 @@
 ---
 name: chef-world-classics
-description: Iconic world dishes engineered for home conditions — pizza (any oven), sushi/rolls at home, ramen, pasta carbonara/bolognese, burgers, tacos, shawarma/gyros, pad thai, khinkali/dumpling family, and plov. Each with the authentic benchmark, the realistic home version, and condition-based adaptations (weak oven, no special gear, ingredient scarcity). Use whenever the user wants to make a famous dish "like the real one" or asks how to adapt one to their kitchen.
+description: >-
+  Iconic world dishes engineered for home conditions — pizza (any oven), sushi/rolls at home, ramen, pasta carbonara/bolognese, burgers, tacos, shawarma/gyros, pad thai, khinkali/dumpling family, and plov. Each with the authentic benchmark, the realistic home version, and condition-based adaptations (weak oven, no special gear, ingredient scarcity). Use whenever the user wants to make a famous dish "like the real one" or asks how to adapt one to their kitchen.
 ---
 
 # Chef World Classics
@@ -12,7 +13,7 @@ Read `references/dish-specs.md` for full per-dish specs (benchmark → home meth
 ## The adaptation method (works for any dish not listed)
 
 1. **Name the soul.** Pizza = charred chewy crust + restrained toppings. Carbonara = silky egg-cheese emulsion, NO cream. Sushi = seasoned rice at body temp + impeccable fish. Ramen = broth depth + alkaline noodles. If you can't name the soul, research before cooking (find 2–3 authoritative versions, extract what's constant — that's the soul; what varies is the costume).
-2. **Map your constraint against the soul.** Weak home oven vs pizza's 400°C need → the crust mechanism must be replaced (steel/skillet tricks), not ignored. No sushi-grade fish → change the FILLING (cooked/cured options), never compromise on raw-fish safety.
+2. **Map your constraint against the soul.** Weak home oven vs pizza's 400°C need → the crust mechanism must be replaced (steel/skillet tricks), not ignored. No verified raw-fish safety path → change the FILLING to a cooked option; never let a label substitute for the required process.
 3. **Replace mechanisms, not just ingredients** (chain `chef-equipment-gastrophysics`): tandoor → screaming skillet + broiler; wok hei → smaller batches + max heat + finishing smoke note; charcoal → smoked paprika + proper crust honesty.
 4. **Declare the trade.** Tell the user what the home version loses and what it gains (usually: 90% of the pleasure at 20% of the logistics). An honest "skillet pizza ≠ Naples, but it's GREAT" beats cosplay.
 
