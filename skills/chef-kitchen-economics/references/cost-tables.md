@@ -44,6 +44,7 @@ Prices shift by region and season — tiers and ratios below stay stable even wh
 | Shell-on shrimp | 50–60% | Shells = 15-min bisque-grade stock |
 | Cabbage/roots | 85–95% | Peels compost or stock bag |
 | Block cheese vs pre-grated | +anti-caking agents avoided | Grates fresher, melts better, ~20–30% cheaper per kg |
+
 Effective price = price ÷ yield (+ credit the bonus stock). A "cheap" whole fish at 50% yield can beat OR lose to fillets — run the number, count your labor honestly.
 
 ## 4. Premium: pays / doesn't
@@ -62,16 +63,17 @@ Effective price = price ÷ yield (+ credit the bonus stock). A "cheap" whole fis
 | Factor | ×2 | ×4 | Rule |
 |---|---|---|---|
 | Main ingredients | ×2 | ×4 | Linear |
-| Salt | ×1.5–1.75 then taste | ×2.5–3 then taste | Under-scale, correct at end |
-| Spices/aromatics | ×1.75 | ×3 | Under-scale |
-| Chili | ×1.5 | ×2–2.5 | Heat perception compounds |
-| Braise liquid | to cover | to cover | Geometry, not multiplication |
+| Salt | Linear by mass % (or start ×1.5–1.75 & adjust) | Linear by mass % (or start ×3 & adjust) | Mathematically linear at equal mass fraction; lower initial dose is a **tasting safety margin**, not a sublinear law (`practical-measures.md`) |
+| Spices/aromatics | Start ×1.75, taste | Start ×3, taste | Conservative start; adjust to taste |
+| Chili | Start ×1.5, taste | Start ×2–2.5, taste | Avoid accidental overshoot |
+| Rice/grain water | `1× rice + fixed pot evap` | `1× rice + fixed pot evap` | **Non-linear:** do NOT double evaporation in the same pot (e.g., 1.5→3 cups rice = 2.25→~3.75 cups water, ATK) |
+| Braise liquid | to cover (⅔ up) | to cover (⅔ up) | Geometry, not multiplication |
 | Sear batches | 2 | 4 | Pan area law — never crowd |
-| Roast time | +10–20% | +20–30% | Cook to internal temp regardless |
+| Roast time | +10–20% | +20–30% | Scales with thickness²; cook to internal temp regardless |
 | Simmer time | ≈same | ≈same once at temp | Bigger mass just takes longer to GET there |
 | Baking | Use baker's % | Use baker's % | Split into standard-size pans; don't bake one mega-cake |
 
 ## 6. Budget-week template (feeds 2–4, one shop)
 - Buy: whole chicken, 500 g ground meat, dried legumes, rice + pasta + potatoes, cabbage/carrots/onions, seasonal veg ×3, eggs ×10, dairy basics, canned tomatoes ×2, bread.
-- Cook: Day 1 roast chicken + veg (carcass → stock overnight). Day 2 stock → soup + leftover chicken. Day 3 lentil-blend bolognese (half for freezer). Day 4 egg fried rice with odds and ends. Day 5 legume curry/stew. Day 6 kotlety + mash. Day 7 freezer bolognese or "pantry improviser night" with what remains.
+- Cook: Day 1 roast chicken + veg (carcass → stock overnight — chill promptly). Day 2 stock → soup + leftover chicken. Day 3 lentil-blend bolognese (half for freezer). Day 4 egg fried rice with odds and ends (using <=24 h chilled rice or freshly fanned rice). Day 5 legume curry/stew. Day 6 kotlety + mash. Day 7 freezer bolognese or "pantry improviser night" with what remains.
 - Every dish maps to a guide in this skillset — budget ≠ boring; budget = technique carrying the load.

@@ -15,8 +15,8 @@ Read `references/cost-tables.md` for price-tier tables, cost-per-protein math, a
 1. **Flavor is cheap; convenience is expensive.** Onions, garlic, spices, acid, technique (browning, braising, fermenting) cost kopecks. Pre-cut, pre-marinated, pre-grated, "snack-sized" cost 2–4× per kg for the same food. The skillset itself is a money printer: technique replaces purchased flavor.
 2. **Cheap cuts + time = expensive taste.** Shoulder, shanks, thighs, whole birds outperform premium cuts in braises. The entire `chef-meat-guide` collagen section is an arbitrage table: flavor lives in worked muscles that the market prices low.
 3. **Waste is the invisible line item.** A household discarding 20–30% of purchased food (typical!) pays a hidden 25–40% tax on everything. Waste reduction (see `chef-zero-waste`) is the highest-ROI "recipe" in this whole skillset.
-4. **Price per usable gram, not per kg.** Bone-in vs boneless, shell-on vs peeled, whole vs fillet: compute yield (whole chicken → ~65–70% usable + free stock; whole fish → ~45–55% + heads for soup). Sometimes the "expensive" boneless option wins on labor; know the math, then choose.
-5. **Premium pays only where it's exposed.** Money shows where the ingredient is naked: finishing olive oil, parmesan, good butter on bread, sushi-grade fish, ripe seasonal tomatoes in a salad. Money vanishes where it's buried: fancy oil for frying, aged cheese melted into casseroles, premium cuts in a stew. Spend loud, save quiet.
+4. **Price per usable gram, not per kg.** Bone-in vs boneless, shell-on vs peeled, whole vs fillet: compute yield (whole chicken → ~65–70% usable + free stock; whole fish → ~45–55% + heads for soup). For dough batch costing (Hamelman), divide total ingredient cost by **total dough weight including water**. Pizza geometry (*Modernist Pizza*): one 45 cm (18") pizza = **254 in²** > two 30 cm (12") pizzas = **226 in²**.
+5. **Premium pays only where it's exposed.** Money shows where the ingredient is naked: finishing olive oil, parmesan, good butter on bread, ripe seasonal tomatoes in a salad. Money vanishes where it's buried: fancy oil for frying, aged cheese melted into casseroles, premium cuts in a stew. Spend loud, save quiet.
 
 ## Budget meal architecture
 
@@ -27,10 +27,13 @@ Read `references/cost-tables.md` for price-tier tables, cost-per-protein math, a
 
 ## Scaling math (×2, ×4, ×10 — what breaks)
 
-- **Linear:** main ingredients, liquids for braises (to cover, not ×N), baking by baker's % (that's what it's FOR).
-- **NOT linear:** salt & spices — scale to ~×1.5–1.75 when doubling, then taste (surface/volume and perception effects); aromatics slightly under-linear; chili well under-linear.
-- **Time:** oven roasts — by internal temp, barely longer; pots — bigger thermal mass = longer to heat, same simmer time; browning — scales with PAN AREA not recipe size: ×4 recipe = 4 batches of searing or you steam everything (the #1 scaling failure).
-- **Equipment ceilings:** a pot ≥75% full boils over; food processor batches; oven trays — rotate or stagger. Write batch counts INTO scaled recipes.
+- **Linear:** main ingredients, baking by baker's % (that's what it's FOR), and **salt mathematically** (same target mass fraction scales linearly — synced with `practical-measures.md`! Starting at ~×1.5–1.75 when doubling and finishing to taste is a **conservative tasting strategy**, NOT a "sublinear physical law").
+- **Non-linear by physics:**
+  - **Rice/grain water:** rice absorbs ~1:1 by volume, while pot evaporation is fixed — when doubling rice in the same pot, do **NOT** double the evaporation allowance (see `chef-grains-legumes-guide`).
+  - **Braise liquids & pan searing:** braise liquid scales to *geometry* (⅔ up meat), not ×N; browning scales with **PAN AREA** (×4 recipe = 4 sear batches or you steam everything).
+  - **Spices/chili:** start conservative (~×1.5–1.75 on ×2) and adjust to taste so volatile heat/pungency doesn't overshoot.
+- **Time:** oven roasts scale with thickness² (cook to internal temp); pots take longer to reach simmer, same simmer time once there.
+- **Equipment ceilings:** a pot >=75% full boils over; food processor batches; oven trays — rotate or stagger. Write batch counts INTO scaled recipes.
 - Batch-cook economics: cook once eat 4× — see meal-prep engineering in `diet-goal-nutrition`; freezer = time arbitrage (label everything, date everything).
 
 ## Shopping strategy
