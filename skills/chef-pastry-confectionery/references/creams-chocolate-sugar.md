@@ -68,7 +68,7 @@ Mirror glaze: gelatin 12 g + water 75 + sugar 150 + glucose/invert 150 + condens
 ## 6. Frostings & glazes quick table
 | Frosting | Base | Character |
 |---|---|---|
-| Swiss meringue buttercream | Swiss meringue (**pasteurized whites**) + soft butter (2:3 sugar:butter vs whites) | Silky, pipes, not too sweet |
+| Swiss meringue buttercream | Swiss meringue (**pasteurized whites**) + soft butter (1:2:3 whites : sugar : butter by weight) | Silky, pipes, not too sweet |
 | American buttercream | Butter + powdered sugar 1:2 | Fast, very sweet, crusts |
 | Cream cheese | Cream cheese + butter + powdered sugar (50 butter : 300 icing sugar : 125 cold full-fat cream cheese, whip >=5 min) | Carrot/red velvet; keep cold |
 | Whipped ganache | 1:2 ganache whipped | Intense, elegant |

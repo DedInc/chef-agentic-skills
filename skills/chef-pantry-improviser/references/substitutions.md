@@ -7,7 +7,7 @@ Swap within a role. Quantities are starting points — taste and adjust.
 |---|---|
 | Lemon juice | Vinegar (any light one, ½ amount), lime, dry white wine reduced, citric acid pinch |
 | Wine (deglazing) | Stock + 1 tsp vinegar, apple juice + vinegar splash |
-| Rice vinegar | Apple/white vinegar diluted 2:1 with water + pinch sugar |
+| Rice vinegar (~3.5%) | 5% apple/white vinegar diluted 2:1 with water + pinch sugar (if using **9% CIS vinegar**, dilute ~2:3 vinegar:water) |
 | Buttermilk/kefir | Milk + 1 tbsp lemon/vinegar per 250 ml, rest 5 min; thin yogurt |
 | Tomato (acidity role) | Splash vinegar + pinch sugar; sumac in dry dishes |
 

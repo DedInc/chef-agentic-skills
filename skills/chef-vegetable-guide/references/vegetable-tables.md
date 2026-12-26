@@ -54,7 +54,7 @@
 | Vegetable | Method | Time |
 |---|---|---|
 | Spinach | Wilt in pan seconds; or raw | 30–60 s; shrinks 10:1 (note: oxalates limit Ca absorption to ~5% vs 52–69% in broccoli/kale/cabbage) |
-| Green beans | Blanch 3–4 min (>88°C kills chlorophyllase; 1 M salt/hard water slows olive-drab pheophytin) + shock, then butter/sauté finish | Squeaky = under, army-green = over |
+| Green beans | Blanch 3–4 min (>88°C kills chlorophyllase; salted boiling water 10–20 g/L helps preserve color — lab proof used 1 M NaCl/Ca²⁺/Mg²⁺, do NOT cook in 6% brine!) + shock, then butter/sauté finish | Squeaky = under, army-green = over |
 | Peas (frozen) | Straight into the pan/pot, 2–3 min | Never longer |
 | Asparagus | Hard sear/roast 8–12 min or blanch 2–3 | **Cut woody ends with a knife** ("snaps where it's tender" is a lever myth — *Food Lab*) |
 | Corn | Grill in husk, cut+sear kernels | Refrigerate immediately after harvest/buying (warmth turns sugar to starch — up to 50% lost in 1 day); scrape cob "milk" into chowders |

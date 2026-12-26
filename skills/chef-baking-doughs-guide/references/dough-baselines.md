@@ -44,7 +44,7 @@ Filled raw-meat dumplings must reach the corresponding safety endpoint (**71°C 
 | Vollkornbrot (100% rye) | 68.4% rye meal + 31.6% cracked | 82% | 2.0% | 1.8% / 41% rye sour | Dock top; 243°C 15 min → 193°C 75 min; wait 48–72 h to slice |
 | Brioche | 100% bread | 9% water + 50% eggs | 2.5% | 5% + 12% sugar + 50% butter | Hold >=½ sugar until gluten forms in home mixers |
 | Bagels | 100% high-gluten | 58% | 2.0% | 1.3% + 0.5% malt | Boil 45 s in 3% malt syrup (~30 g/L) |
-| Pretzels | 100% bread | 54% | 2.0% | 2% + 5% butter + 0.2% malt | Cold 4% NaOH (39 g/L, 5 s, **full PPE!**) or baked-soda bath |
+| Pretzels | 100% bread | 54% | 2.0% | 2% + 5% butter + 0.2% malt | Cold 4% NaOH (39 g/L, 5 s — **add lye to cold water, NEVER water to lye; stainless/glass only, NEVER aluminum; gloves + goggles**) or baked-soda bath |
 
 ## 4. Key baking weight conversions (Figoni, per 1 kg replaced)
 | Substitution | Formula (by mass) |

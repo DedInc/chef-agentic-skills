@@ -26,7 +26,7 @@ A recipe is written in the author's market; the cook shops in their own. The loc
 | Scallions | Зеленый лук |
 | Beet greens/chard | Ботва свеклы — same organ, free at the bazaar |
 | Ground lamb/beef mix | Фарш from the bazaar butcher, ask the fat percent out loud |
-| Prosciutto (cooked role) | Any dry-cured meat locally available; raw-plate role: postpone or serve local cured horse/beef (kazy culture is a FEATURE, not a fallback) |
+| Prosciutto (cooked role) | Any dry-cured meat locally available; raw-plate role: postpone or swap to a validated ready-to-eat dry-cured local meat (note: fresh/raw kazy requires cooking, not raw serving like prosciutto) |
 | Kaffir lime leaf | Lime zest + bay (declared trade: 60%) |
 | Fish sauce | Soy + anchovy paste, or soy + salted-caper mash; Worcestershire in beef dishes |
 | Mirin | Sugar + vinegar splash + water, or sweet white wine |

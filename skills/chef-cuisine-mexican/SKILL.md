@@ -30,7 +30,7 @@ Protocol: stem+seed → toast on dry skillet 20–30 s per side (fragrant, NOT a
 ## Salsa architecture (the living sauce system)
 - **Raw (cruda):** tomato+onion+chili+cilantro+lime+salt = pico de gallo. Chop, salt, 10 min rest.
 - **Cooked-charred (asada):** tomatoes/tomatillos+onion+garlic+chili charred on dry skillet or under broiler → blend → optionally fry the blend in hot oil (sofreír — deepens dramatically). This char-then-blend move is THE Mexican technique to steal for everything.
-- **Table (macha/taquera):** chili-oil family, keeps for weeks.
+- **Table (macha/taquera):** chili-oil family (dried chilies/nuts/seeds only keep longer chilled; if non-acidified fresh OR dried garlic/herbs remain in the oil, keep strictly ≤4°C for ≤4 days or freeze per S7).
 A taco stand runs on 2–3 salsas of different heat/acid — build the same at home: one bright-raw, one deep-cooked. Salsa = the acid+heat levers in jar form.
 
 ## Moles, demystified

@@ -66,7 +66,7 @@ Lamb fat (tallow) congeals below ~40°C — serve lamb HOT, on warm plates, with
 
 ## 6. Ground meat engineering
 - Fat %: burgers 20–25%; meatballs 15–20%; sauces (bolognese-style) 15%+. Lean grind = dry everything.
-- Salt TIMING defines texture (*The Food Lab* / *Fennema*): salt mixed in and rested dissolves myofibrillar proteins (optimal swelling ~3.5% NaCl; >4% causes salting-out/shrinkage) → springy/sausagey.
+- Salt TIMING defines texture (*The Food Lab* / *Fennema*): salt mixed in and rested dissolves myofibrillar proteins (lab protein-extraction peak ~3.5% NaCl; >4% salting-out/shrinkage — finished fresh sausage eating salt is 1.5–2%) → springy/sausagey.
   - **Burgers:** salt ONLY the exterior right before cooking; for smash burgers, press strictly in the **first <=30 s** (after 1 min, fat renders and pressing dumps juice: 78% yield at <=30 s vs 66% at 3 min).
   - **Sausages:** 1.5% salt + 4–24 h cold rest cuts cooking loss from 18% to 4%; poach gently in beer/water to ~60–65°C then quick-sear cuts grill loss from 38% to 19%.
   - **Kotlety/meatballs/meatloaf:** moderate pre-salt OK; panade (~15% bread+milk) + gelatin/minced mushrooms keeps them tender.
