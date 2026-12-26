@@ -11,7 +11,7 @@ description: >-
 
 An appliance is a heat-transfer profile plus manufacturer limits. Convert the **function** of a technique, not just its clock time.
 
-Read `references/appliance-playbook.md` for conversion patterns and device-specific safety gates.
+Read `references/appliance-playbook.md` for Baldwin/FSIS sous-vide pasteurization tables, ice-bath cooling, cookware thermal physics, and device-specific safety gates.
 
 ## Conversion protocol
 
@@ -19,17 +19,24 @@ Identify what the original step must achieve: crust, evaporation, pasteurization
 
 Manufacturer limits win for pressure-cooker minimum liquid, maximum fill, blender hot-liquid handling and microwave-safe containers. Do not invent a universal minimum or a workaround that contradicts the manual.
 
-## Sous vide
+## Sous vide (Baldwin / FSIS core rules)
 
-Separate **bath temperature**, **time for the food center to heat**, **pasteurization hold**, **food thickness/start temperature**, and **texture time**. Never claim that a bath setting plus a generic clock automatically makes poultry/ground food safe. For safety-critical low-temperature cooking, use a complete applicable source; otherwise offer the conventional safe-minimum-temperature path.
+- **Pasteurization ≠ sterilization:** sous vide achieves 6D–7D reduction of vegetative pathogens (*Salmonella*, *Listeria*, *E. coli*), NOT spore destruction (*C. botulinum*/*C. perfringens* spores survive; commercial sterilization requires 121°C / 2.4 min).
+- **Danger-zone ceiling:** keep food in 5–54.4°C strictly **<4 h**; core must reach 54.4°C in **≤6 h**. Never cook below 54.4°C for >2–4 h.
+- **Bath calibration:** set `T_bath = T_core + 0.5°C` and verify bath temperature with a calibrated thermometer (±1°C error can add ~15 min of undercooking on poultry). Combi ovens <100°C are unsuitable for sous-vide pasteurization (70–200% heat-transfer variance).
+- **Heat-transfer physics:** water conducts ~23× better than air; heating time scales with thickness squared (`t ∝ d²`). Frozen (−18°C) vs chilled 25 mm meat adds only ~10 min (48 vs 58 min).
+- **Bag rules:** no raw garlic in the bag (stays pungent + anaerobic risk if mishandled — use garlic powder); no butter in the bag (steals fat-soluble flavor); avoid long EVOO cooks (>a few hours → metallic); boil off wine alcohol before sealing.
 
-## Blender
+## Cookware & surface physics
 
-Hot-liquid handling is model-specific. If the manufacturer prohibits hot liquids in a sealed jar, cool the contents or use a suitable immersion/vented system; do not prescribe "crack the lid" as a universal hack.
+- **Thermal profile (volumetric heat capacity J/cm³·K | conductivity W/m·K):** carbon steel (3.85 | 54), cast iron (3.22 | 80), aluminum (2.48 | 204), copper (3.40 | 386). Carbon steel holds more heat per unit volume than cast iron; aluminum/copper respond fastest.
+- **Coating limits:** PTFE nonstick degrades above **232–250°C** (never dry-preheat for searing/wok); silicone degrades above **240°C**.
+- **Emissivity & thawing:** matte-black baking sheets (emissivity ~1.0) brown bottoms much faster than shiny aluminum (~0.04) — lower oven temp ~15°C or check early. An aluminum tray thaws frozen meat >2× faster than wood or plastic.
 
-## Slow cooker and dry kidney beans
+## Blender & slow cooker gates
 
-Do not cook raw dry red kidney beans directly from dry/soaked state in a slow cooker. Use the separate boil treatment in `chef-grains-legumes-guide` or canned beans before slow cooking.
+- **Blender:** hot-liquid handling is model-specific. If the manufacturer prohibits hot liquids in a sealed jar, cool the contents or use an immersion/vented system; do not prescribe "crack the lid" as a universal hack.
+- **Slow cooker + dry kidney beans:** never cook raw dry/soaked red kidney beans directly in a slow cooker (phytohemagglutinin risk). Boil separately per `chef-grains-legumes-guide` or use canned beans.
 
 ## Gastrophysics core
 

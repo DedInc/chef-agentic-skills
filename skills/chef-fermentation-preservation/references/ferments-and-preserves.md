@@ -4,37 +4,49 @@
 
 | Goal | Method class | What must be controlled |
 |---|---|---|
-| Fridge pickle for flavor | Refrigerated vinegar pickle | recipe acidity, refrigeration, clean handling |
-| Live vegetable ferment | Product-specific fermentation method | formulation, submersion, temperature/time and discard signs |
-| Shelf-stable high-acid food | Tested boiling-water/steam canning method | exact recipe, jar size, processing time, altitude |
-| Shelf-stable low-acid food | Tested pressure-canning method | exact recipe, canner, pressure/time, altitude |
-| Garlic/herbs in oil | Refrigerated/frozen unless validated acidification is used | time + <=4°C or freezing |
-| Cure/aging | Product-specific validated process | salt/cure, temperature, time, humidity/handling as applicable |
+| Fridge pickle for flavor | Refrigerated vinegar pickle | recipe acidity (~2.5% acid), refrigeration ≤4°C |
+| Live vegetable ferment | Lacto-fermentation | ≥2% salt of total mass, submersion, temp/time, discard colored/fuzzy mold |
+| Shelf-stable high-acid (`pH ≤ 4.6`) | Tested boiling-water or steam canning | exact recipe, jar size, headspace, processing time (≤45 min for steam), altitude |
+| Shelf-stable low-acid (`pH > 4.6`) | Tested pressure canning | exact recipe, pressure canner, 10-min vent, psi/time, altitude |
+| Garlic/herbs in oil | Refrigerated/frozen (unless validated acidification) | ≤4°C for ≤4 days, or freeze |
+| Cure/aging | Product-specific validated process | salt/nitrite cure, temperature, time, humidity |
 
-## 2. Fridge pickles
+## 2. USDA / NCHFP canning tables & altitude adjustments
 
-A fridge pickle is a flavor technique, not permission for room-temperature shelf storage. Keep refrigerated and give a storage time only when the selected recipe/source supports it.
+### Altitude adjustments (Almaty ~700–900 m / 2,300–2,950 ft highlighted)
+| Altitude | Water-bath add | Dial-gauge psi | Weighted-gauge psi | Jam finish temp |
+|---|---|---|---|---|
+| 0–1,000 ft (0–305 m) | Base time | 11 psi (up to 2,000 ft) | 10 psi | 104.4°C |
+| **1,001–3,000 ft (305–914 m)** | **+5 min** | **12 psi (2,001–4,000 ft)** | **15 psi (>1,000 ft)** | **102.2°C (2,000 ft) / 101.1°C (3,000 ft)** |
+| 3,001–6,000 ft (915–1,829 m) | +10 min | 13 psi (4,001–6,000 ft) | 15 psi | −1°C per 300 m |
+| >6,000 ft (>1,829 m) | +15 min | 14 psi (6,001–8,000 ft) | 15 psi | −1°C per 300 m |
 
-## 3. Canning
+### Acidification, headspace & suspect jars
+- **Tomatoes & figs (mandatory acidification):** per 1 qt (~1 L): **2 tbsp bottled lemon juice** OR **½ tsp citric acid** (tomatoes: or 4 tbsp 5% vinegar); per 1 pint (~0.5 L): **1 tbsp bottled lemon juice** OR **¼ tsp citric acid**. In salsa, lemon juice can replace vinegar 1:1, **NEVER** replace lemon juice with vinegar; never pre-thicken with flour/starch.
+- **Headspace:** jams/jellies **6 mm**, fruits/tomatoes/pickles **12 mm**, low-acid foods **2.5–3 cm**.
+- **Modern Ball/Kerr plastisol lids (2015+):** do NOT boil or simmer; wash in warm soapy water and keep at room temperature.
+- **Suspect home-canned low-acid/tomato jars:** boil **10 min (+1 min per 1,000 ft above 1,000 ft)** before tasting. If a jar is swollen, leaking, or spurts on opening, **do NOT taste** — detoxify by covered boiling for **30 min** before disposal.
 
-Do not invent processing times, acid quantities or jar sizes. Use the chosen tested method as one coherent protocol. If the user lacks a pressure canner for a low-acid shelf-stable project, freezing/refrigeration is the useful alternative.
+## 3. Noma fermentation protocols (safety-screened)
 
-## 4. Garlic in oil
+| Ferment | Core formula & conditions | Critical safety gates |
+|---|---|---|
+| **Lacto-veg** | **2% non-iodized salt** of total weight (produce in vacuum OR produce+water in brine); 21°C (6–7 d) or 28°C (4–5 d) | Keep submerged; flat white Kahm yeast = harmless; colored/fuzzy mold = **discard all** |
+| **Kombucha** | 12°Bx start (240 g sugar + 1.76 kg water + 200 g [10%] starter); 28°C for 7–9 d → finish pH 3.5–4.0; bottle ~8°Bx | Verify start **pH ≤ 4.5**; use pressure-rated flip-top bottles & refrigerate promptly; colored mold = discard all |
+| **Vinegar (2-stage)** | Sweet liquid ≥14°Bx + saison yeast → 6–7% ABV → kill yeast **70°C / 15 min** → +20% unpasteurized backslop + aquarium aerator (10–14 d) | Sanitize aeration stone/tubing; verify sharp acetic acidity |
+| **Vinegar (1-stage)** | Juice + 20% backslop + **8% food-grade 96% ethanol** (OR 23.4% backslop + 20% 40% vodka ≈ 6.7% ABV) | Use food-grade ethanol only; cover with breathable cloth |
+| **Koji** | *A. oryzae*: 30°C, 70–75% RH, 44–48 h (dies >42°C). *A. luchuensis*: 28°C, 36 h | **Wear respirator/mask** when dusting dry spores; discard pink/orange/black/green wild molds |
+| **Shio koji** | 400 g koji + 400 g water + 40 g salt (5% total), ferment 7–10 d @ room temp then refrigerate | **Marinate raw meat/poultry STRICTLY in fridge ≤4°C** (never room temp) |
+| **Miso / Peaso** | 3:2 cooked legumes : koji + **≥4% total salt min** (6%+ Japanese baseline, 8–10% multi-year); weight ≥50%; 3–4 mo | **NEVER use toxic *Narcissus* or cyanogenic stone-fruit kernels**; white *A. oryzae* on dry salt is normal, discard colored/unidentified mold |
+| **Garum** | PID-controlled **60°C** enzymatic autolysis + **~12% total salt** (4–10 wk), OR **18% salt** @ room temp (8–9 mo) | ***C. botulinum* spores survive 60°C** — never use unreliable auto-off rice cookers; verify calibrated temp, salt, and pH |
+| **Black garlic / fruit** | Constant **60°C** Maillard reaction (NOT fermentation): 6–8 wk garlic, ~8 wk apples | Keep sealed against drying; refrigerate or freeze after finishing |
 
-NCHFP: homemade non-acidified garlic-in-oil at 40°F/4°C or below for no more than **4 days**, or freeze for longer storage. Source: https://nchfp.uga.edu/how/freeze/vegetable/freezing-garlic-in-oil/
+## 4. Garlic & herbs in oil
 
-## 5. Dairy and starter projects
+NCHFP: homemade non-acidified garlic- or fresh-herb-in-oil at **≤4°C / 40°F for ≤4 days**, or freeze for longer storage. Source: https://nchfp.uga.edu/how/freeze/vegetable/freezing-garlic-in-oil/
 
-Yogurt and sourdough are allowed as culinary projects, but exact incubation/storage instructions should match the culture/product method in use. Do not treat tangy smell as a universal pathogen test.
+## 5. Cures, dairy & troubleshooting vocabulary
 
-## 6. Kombucha and pressurized ferments
-
-Fermentation can generate pressure. Use containers intended for the relevant carbonation/fermentation step and a complete method. If fuzzy mold appears, discard the batch rather than tasting around it.
-
-## 7. Cures and aging
-
-Gravlax, cured yolks, confit and dry-aging are not interchangeable preservation systems. Use a matching source before assigning a storage life. Freezing fish reduces parasite risk under applicable conditions but does not kill all harmful germs.
-
-## 8. Troubleshooting vocabulary
-
-Describe what is observed (flat film, fuzzy growth, gas, odor, texture) but separate diagnosis from an edible/safe guarantee. When the safety decision needs data that are missing, say so.
+- Gravlax, cured yolks, confit and dry-aging are not interchangeable preservation systems. Freezing fish reduces parasite risk under FDA conditions (−35°C/15 h or −20°C/7 d) but does not kill bacteria or viruses.
+- Yogurt and sourdough are culinary projects; follow the active culture's incubation/storage method and never treat tangy smell as a universal pathogen test.
+- Describe what is observed (flat film, fuzzy growth, gas, odor, texture) and separate diagnosis from an edible/safe guarantee.
