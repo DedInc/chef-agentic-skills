@@ -8,43 +8,43 @@ description: >-
 
 Pastry is the precision wing of cooking: temperatures matter to the degree, grams matter to the gram, and almost every classic dessert is 3–4 base preparations combined. Master the bases, and every dessert is assembly.
 
-Read `references/creams-chocolate-sugar.md` for base formulas, chocolate tempering curves, and sugar stages.
+Read `references/creams-chocolate-sugar.md` for base formulas, meringue egg-safety rules, chocolate tempering curves, sugar stages with altitude adjustments, and hydrocolloid notes.
 
 ## The base-preparation system (everything is LEGO)
 
 | Base | Skeleton | Becomes |
 |---|---|---|
-| Crème anglaise | Yolks + sugar + milk to 82–84°C | Ice cream, bavarois, sauce |
-| Pastry cream | Anglaise + starch, BOILED | Éclairs, tarts, Napoleon layers |
+| Crème anglaise | Yolks + sugar + milk to **79–83°C** | Ice cream, bavarois, sauce |
+| Pastry cream | Anglaise + starch, BOILED 1–2 min | Éclairs, tarts, Napoleon layers |
 | Ganache | Chocolate + hot cream | Truffles, glazes, fillings, tart bases |
-| Whipped cream (33%+) | Cold, medium peaks | Mousses, toppings, lightener |
-| Meringue (Fr/Sw/It) | Whites + sugar, 3 techniques | Pavlova, macarons, mousse base, frosting |
-| Curd | Juice + yolks + sugar + butter | Lemon tart, fillings |
-| Caramel | Sugar stages 160–180°C | Sauces, brittle, decor |
+| Whipped cream (30–33%+) | Cold (5–10°C, chilled >=12 h), medium peaks | Mousses, toppings, lightener |
+| Meringue (Fr/Sw/It) | Whites + sugar, 3 techniques (**pasteurized whites** for no-bake/torched) | Pavlova, macarons, mousse base, frosting |
+| Curd | Juice + yolks + sugar + butter (~80°C) | Lemon tart, fillings |
+| Caramel | Sugar stages (sucrose 160–170°C; fructose ~105–110°C) | Sauces, brittle, decor |
 | Sponge family | See baking guide | Structure for layer cakes |
 
 A "fancy" dessert = 2–3 bases + texture contrast + temperature contrast. Design like that and everything plates like a restaurant.
 
 ## Non-negotiable disciplines
 
-1. **Thermometer, scale, timer — in that order of importance.** Anglaise at 85°C+ is scrambled eggs; caramel 10°C apart is a different product; chocolate tempering is a ±1–2°C game.
-2. **Temper everything that could shock:** hot liquid into yolks gradually (ladle-while-whisking); cold into warm gelatin never (lumps); chocolate to cream both warm-ish.
-3. **Gelatin math:** standard set ≈ 8–10 g leaf/powder per 500 ml; mousse (with whipped structure) less; panna cotta trembles at 7–8 g/500 ml — wobble is the point. Bloom in cold water always; never boil (weakens); pineapple/kiwi/papaya raw kill it (enzymes) — boil the fruit first.
-4. **Whipping discipline:** cream to MEDIUM peaks for folding (stiff = grainy mousse); whites — clean bowl, gradual sugar; fold in thirds, first third sacrificial.
-5. **Sweetness balance is flavor-balance:** acid (citrus, berries, passion fruit) and salt (pinch everywhere, flake on caramel) rescue desserts from flat sweetness; bitter (dark chocolate, coffee, burnt notes) adds adulthood. Audit any found dessert recipe for missing acid/salt — the #1 internet dessert flaw.
+1. **Thermometer, scale, timer — in that order of importance.** Anglaise at 85°C+ is scrambled eggs (only 3–5°C margin!); caramel 10°C apart is a different product; chocolate tempering is a ±1–2°C game. Use **unsalted butter** (salted butter varies 2–2.5% salt) and control salt explicitly.
+2. **Temper everything that could shock (Figoni rule):** slowly add the ingredient that *causes* the problem into the one that *is* the problem (hot milk into yolks; cold cream into melted gelatin).
+3. **Gelatin math (Figoni/McGee):** standard set ≈ 8–10 g powder/leaf per 500 ml (1% soft, 3% firm); panna cotta trembles at 7–8 g/500 ml. Leaf gelatin is interchangeable **leaf-for-leaf** across Bloom grades (Platinum 1.7 g, Gold 2.0 g, Silver 2.5 g, Bronze 3.3 g; absorbs 5× water; reaches full set after **18 h**). Never boil; raw **pineapple, kiwi, papaya, fig, melon, prickly pear, and fresh ginger** contain proteases that liquefy gelatin — boil them briefly first.
+4. **Whipping discipline:** cream >=30% fat chilled >=12 h (optional 5 ml lemon juice per 250 ml speeds whipping) to MEDIUM peaks for folding. Egg whites: **0.01% liquid fat** collapses foam; **salt weakens white foam** (salt the base, not the whites); copper/silver bowls or **0.5 g cream of tartar / 2 ml lemon juice per white** stabilize foam. Fold in thirds, first third sacrificial.
+5. **Sweetness & cocoa chemistry:** acid (citrus, berries, passion fruit) and salt rescue desserts from flat sweetness. **Natural cocoa (pH ~5)** reacts with baking soda; **Dutch-processed cocoa (pH 7–8)** does NOT. Two-texture cookies (Fennema $T_g$): fructose/invert ($T_g$ 5°C) keeps centers chewy while sucrose ($T_g$ 62°C) sets crisp edges.
 
 ## Failure hotline
 
 | Symptom | Cause | Fix |
 |---|---|---|
-| Custard grainy/scrambled | Overheated | Strain immediately + blend; next time 82–84°C, off-heat carryover counted |
-| Ganache split (oily) | Too hot or ratio | Whisk in warm milk 1 tsp at a time — re-emulsifies |
+| Custard grainy/scrambled | Overheated (>=85°C) | Strain immediately + blend; next time **79–83°C** (or add 8 g flour / 5 g starch per 250 ml for boil-proof insurance) |
+| Ganache split (oily) | Too hot or ratio | Chill half 10 min in freezer, heat other half >=70°C, pour hot into cold & beat (or whisk in warm milk 1 tsp at a time) |
 | Mousse didn't set | Gelatin math/boiled/enzyme fruit | Recalculate; remelt base gently, re-add bloomed gelatin |
-| Meringue weeping | Undissolved sugar / underbaked | Swiss or Italian method next time; rub test (no grit) |
-| Chocolate seized | Water drop | 1 tbsp warm cream/oil whisked in → sauce (tempering is dead, repurpose) |
+| Meringue weeping | Undissolved sugar / underbaked | Swiss or Italian method next time (with **pasteurized whites** if unbaked); rub test (no grit) |
+| Chocolate seized | Water drop | Whisk in plenty of warm cream/liquid → chocolate sauce (tempering is dead, repurpose) |
 | Chocolate bloomed (gray) | Bad temper or temp swings | Cosmetic only — remelt and retemper |
-| Caramel crystallized | Agitation/impurity | Add water, remelt, don't stir — swirl; brush pot walls |
-| Cake layers dry | Overbaked (see baking guide) | Syrup soak (sugar+water 1:1 + flavor) — professional standard anyway |
+| Caramel crystallized | Agitation/impurity | Add lemon juice of ½ lemon or splash water, off heat 5 min, remelt without stirring — swirl; brush pot walls |
+| Cake layers dry | Overbaked (check core >90°C) | Syrup soak (sugar+water 1:1 + flavor) — professional standard anyway |
 
 ## Plating a dessert like a restaurant (60-second version)
 Odd numbers; one tall element; sauce UNDER or dotted, not flooded; crunch element always (crumble, tuile, nuts); temperature contrast (warm thing + cold thing) reads as luxury; wipe the rim. Details in `chef-menu-event-planning`.
