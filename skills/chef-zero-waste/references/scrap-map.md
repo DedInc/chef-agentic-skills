@@ -13,7 +13,7 @@
 | Cauliflower leaves | Roast like any brassica green — crispy and sweet |
 | Kale/chard stems | Pickle, or sauté first (2–3 min head start on leaves) |
 | Fennel fronds | Herb finish for fish; stalks → stock |
-| Potato peels | Wash well → oil+salt → 200°C crisps; only green-free peels |
+| Potato peels | Wash well → oil+salt → 200°C crisps; ONLY green-free peels (green = solanine) |
 | Tomato cores/skins (from canning/sauce) | Simmer into the sauce or dry → tomato powder |
 | Pepper cores/trim | Stock bag (small amounts) or fermented hot-sauce filler |
 | Mushroom stems | Stock bag star, or duxelles (minced sauté) |
@@ -23,7 +23,7 @@
 | Ginger peels | Steep → tea/syrup base |
 | Garlic paper-and-ends | Stock bag |
 | Herb stems (soft: parsley/cilantro/dill) | Chop fine — MORE flavor than leaves; blend into sauces, freeze in oil cubes |
-| Herb stems (woody: rosemary/thyme) | Infuse oils/vinegars; skewers for grilling |
+| Herb stems (woody: rosemary/thyme) | Infuse vinegars or skewers for grilling; if infused in oil without validated acidification, refrigerate **<=4°C for <=4 days** or freeze (botulism risk — NCHFP/CDC) |
 
 ## Fruit
 | Scrap | Use |
@@ -33,7 +33,8 @@
 | Overripe bananas | Banana bread (the law), pancakes, freeze for smoothies/nice-cream |
 | Berry mush | 5-min compote for pancakes/yogurt; shrub (beverage skill) |
 | Melon rinds | Quick-pickle (watermelon rind pickle is a classic) |
-| Stone-fruit pits (small qty) | Steep in cream for almond-noyau note (then discard pits) |
+
+*Safety exclusion:* **Do NOT steep raw stone-fruit pits/kernels** (apricot, peach, plum, cherry) in cream or alcohol — kernels contain cyanogenic **amygdalin**, which hydrolyzes into hydrogen cyanide (HCN). Use commercial bitter-almond extract or certified food-grade noyau flavoring instead (see `safety-sources.md` S14).
 
 ## Animal
 | Scrap | Use |
@@ -41,8 +42,8 @@
 | Chicken carcass/bones | Stock, always; 2× use OK (second = weaker, for grains) |
 | Chicken skin | Render crisp → "gribenes" garnish + schmaltz |
 | Chicken/duck/bacon fat | Strain, jar, fridge — roast-potato gold |
-| Fish heads/bones (lean fish) | 20–30 min stock (not longer — bitter); heads = the soup-richness secret |
-| Shrimp shells | 15-min sauté-then-simmer stock → bisque/paella liquid |
+| Fish heads/bones (lean fish) | 20–30 min stock (no gills; longer turns bitter); heads = the soup-richness secret |
+| Shrimp shells | 15–30 min sauté-then-simmer stock → bisque/paella liquid |
 | Cheese rinds (hard, natural) | Simmer in soups/sauces; microwave-crisp → frico snack |
 | Ham/salami ends | Bean pots, carbonara-adjacent, split-pea soup |
 | Bones post-roast | Still stock-worthy (roasted = better) |
@@ -67,5 +68,5 @@
 - **Fridge frittata / запеканка:** eggs bind anything sautéable.
 - **Everything-fritters:** grated tired veg + egg + flour + pan (pantry improviser template).
 - **Panzanella / fattoush:** stale bread + soft tomatoes + acid = the dish INVENTED for this problem.
-- **Compost-free herb oil:** blanch fading soft herbs, blend with oil, freeze cubes — flavor bank.
+- **Compost-free herb oil:** blanch fading soft herbs, blend with oil, **freeze in cubes** (never store fresh-herb oil at room temp or >4 days in fridge).
 - **"Bottom-of-bag" granola/crumble topping:** nut ends + oat dust + butter + sugar.

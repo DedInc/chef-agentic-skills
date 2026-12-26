@@ -13,7 +13,12 @@ Read `references/scrap-map.md` for the ingredient-by-ingredient scrap map and re
 ## The three loops
 
 ### Loop 1 — Prevent (beats any recycling)
-- **Buy to a plan, store to physics:** apples/bananas/tomatoes emit ethylene — keep away from everything else; herbs = flowers (jar of water, bag over); mushrooms in paper never plastic; potatoes+onions apart (mutual ripening agents); bread at room temp ≤ 2 days then FREEZE sliced (fridge staleing is fastest — the counterintuitive one).
+- **Buy to a plan, store to physics:**
+  - *Ethylene emitters* (apples, bananas, pears, tomatoes) — keep away from ethylene-sensitive produce (broccoli, cabbage, carrots → bitter isocoumarins, cucumbers, lettuce → russet spotting, parsley, potatoes → sprouting, spinach).
+  - *Chilling-injury thresholds (Fennema/McGee):* keep unripe tomatoes (<13°C), bananas (<12°C), eggplant/cucumbers/peppers/zucchini (<7–10°C), avocados, and peaches (<8°C turn mealy) out of the cold fridge. Store potatoes at **7–10°C** (cold fridge <4°C converts starch to sugar → dark/bitter frying & high acrylamide); sweet corn chills immediately (warmth converts sugar to starch).
+  - *Herbs & mushrooms:* herbs = flowers (jar of water, bag over); mushrooms in paper, never sealed plastic; potatoes + onions apart.
+  - *Bread & nuts:* bread stales fastest in the fridge (~0–10°C, amylopectin retrogradation peaks near 4°C — 1 day at 7°C ≈ 6 days at 30°C; reversible >60°C). Keep at room temp <=2 days, then **FREEZE sliced**. Store nuts in airtight glass in the fridge/freezer (every −10°C doubles shelf life; Brazil nuts WHO selenium limit ~14 g/day).
+  - *Smart freezing & thawing:* freeze liquids/meats in **flat sheets** in freezer bags (>2× faster than cylinders; plastic wrap alone is gas-permeable). Thaw meats on an **aluminum tray** (>2× faster than wood/plastic) inside the fridge or cold-water method.
 - **FIFO discipline:** new behind old; one "eat me first" bin in the fridge — the single highest-impact habit.
 - **Cook the plan's fragile items first**, hardy items late-week (leafy → roots order).
 
@@ -28,9 +33,11 @@ The big five transforms, in order of value:
 ### Loop 3 — Leftover engineering (design, not reheating)
 Rule: **change the FORM, not just the temperature.** Reheated dinner = sad copy; transformed dinner = new dish:
 - Roast meat → fried rice, tacos, salad topper, soup garnish. Mash → fishcake/kotlety base, gnocchi direction, shepherd's-pie lid.
-- Cooked grains → fried rice (BETTER day-old — designed for it), grain salads, stuffed vegetables.
-- Braises/soups → improve overnight by design; plan them as 2-day dishes and call it aging, because it is.
+- Cooked grains → fried rice (rapidly cooled & refrigerated <=24 h per FSA rule in `chef-food-safety`, OR fresh rice spread hot under a fan for 1 h to dry surface without staling), grain salads, stuffed vegetables.
+- Braises/soups → improve overnight by design (cool rapidly in shallow pans to <=4°C); plan them as 2-day dishes.
+- Leftover pizza → reheat in a lidded skillet with 10 g oil (3× faster heat transfer, restores crisp base; or fold yesterday's Neapolitan into a skillet pizzadilla).
 - The weekly "зачистка" slot: one meal/week is officially pantry-improviser night (chain `chef-pantry-improviser`) — institutionalized, it prevents 80% of fridge decay.
 
 ## Safety boundary (zero-waste ≠ zero-judgment)
-Mold on soft/wet food (berries, bread, sauces, soft cheese) = whole item out (invisible mycelium spreads); hard cheese/firm veg = cut 2–3 cm around, rest fine. Slimy meat/fish, off smells, bulging cans, rice left warm for hours — out, no heroics. Reheat leftovers once, fully hot; fridge life table in `chef-food-safety`. Saving 20 rubles of rice is not worth a day of your life — the circular kitchen recycles flavor, never risk.
+- **Mold (USDA FSIS):** soft/wet foods (berries, bread, sauces, yogurt, soft cheese, cooked leftovers) AND **sliced, shredded, or crumbled cheese** (even hard varieties) = **whole item out** (invisible hyphae & mycotoxins spread). On **solid blocks of hard cheese or firm vegetables** (carrots, cabbage, bell peppers), cut at least **2.5 cm (1 inch) around AND deep** below the spot without letting the knife touch the mold, then re-wrap cleanly. **Never sniff moldy food.**
+- **No-heroics discards:** slimy meat/fish, off smells, bulging/leaking cans, rice left warm for hours (*B. cereus* toxin survives boiling), or unvalidated raw stone-fruit-pit infusions (amygdalin/cyanide). Reheat leftovers once, steaming hot; fridge life table in `chef-food-safety`. Saving 20 rubles of rice is not worth a day of your life — the circular kitchen recycles flavor, never risk.

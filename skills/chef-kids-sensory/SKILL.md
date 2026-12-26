@@ -14,6 +14,7 @@ Kids are not broken adults — they are supertasters with evolutionary caution t
 
 - **Choking geometry (≈ under 4 y.o.):** round + firm + coin-sized = danger. Grapes/cherry tomatoes QUARTERED lengthwise; hot dogs/sausages lengthwise then pieces; whole nuts, hard candy, popcorn — no; raw carrot/apple → grated or thin sticks; nut butter thin-spread, never spoon-glob. Seated eating, adult present.
 - **Under 1 year:** NO honey (infant botulism — absolute), no whole milk as main drink, minimal salt (immature kidneys) — cook family food, remove baby's portion BEFORE salting (works for almost every dish in this skillset).
+- **Raw flour & raw dough (CDC/FDA):** raw flour can carry *E. coli* and *Salmonella*. Children must **NEVER** eat raw cookie dough/batter or play with homemade **raw-flour salt dough/playdough** (use commercial playdough or heat-treated flour crafts instead, and wash hands with soap and water after handling flour/dough).
 - **Allergy protocol:** first exposures to major allergens one-at-a-time per current pediatric guidance (early introduction is the modern direction — parents follow their pediatrician); for OTHER kids at your table, treat every stated allergy as anaphylactic-grade (`diet-restrictions-allergens` protocol, cross-contact included). Kids' parties: allergen cards + ingredient list saved on the phone.
 - Use `chef-food-safety` for age/vulnerability-specific restrictions and actual doneness/storage controls; do not invent a universal child-only leftover window.
 
@@ -38,11 +39,11 @@ Kids are not broken adults — they are supertasters with evolutionary caution t
 | Age | Real jobs |
 |---|---|
 | 2–3 | Wash produce, tear lettuce, stir cold bowls, sprinkle (pre-measured) |
-| 4–5 | Butter knife spreading, egg cracking (with backup), mashing, rolling dough, salad spinner (the ride) |
+| 4–5 | Butter knife spreading, egg cracking (with backup), mashing, rolling dough (wash hands after — no tasting raw flour), salad spinner (the ride) |
 | 6–8 | Measuring & scale, peeler, whisking, forming kotlety/meatballs, microwave steps |
 | 9–12 | Real knife with claw-grip teaching (small chef knife > "safe" dull one), stove with supervision, reading recipes aloud as sous-chef |
 | 13+ | Full dishes start-to-finish; assign one family dinner/week — the training progression begins (`chef-training-progression`) |
-Rules: apron = uniform = ceremony; one job per kid per dish; mess is tuition; taste-as-you-go is the habit to install (it's palate training — the same drill professionals use).
+Rules: apron = uniform = ceremony; one job per kid per dish; mess is tuition; taste-as-you-go (cooked/safe components only — never raw meat, eggs, or flour) is the habit to install.
 
 ## Kids' party quick-spec
 Mini/handheld everything (sliders, skewers-without-sharp-sticks for small ones, muffin-form anything); one build-your-own station (pizza/taco) = entertainment + dinner; dessert visible early reduces main-course sabotage (announced schedule); allergy sweep at invite; adult food separately — grown-ups deserve dinner too (chain `chef-menu-event-planning`).

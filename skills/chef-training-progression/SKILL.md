@@ -31,7 +31,7 @@ On a low-resource day, prescribe **one drill on one familiar dish** with one suc
 - **Fix-the-dish drill:** deliberately make a bland or over-acidic base, then rescue it with the balance levers (`chef-flavor-balance` repair table). Diagnosis under pressure = the actual chef skill.
 - **Single-element meditation:** eat one ingredient (tomato, cheese, an olive) with full attention: attack, mid-palate, finish, texture, aroma via retro-nasal breath. Sounds silly, builds vocabulary — you can't adjust what you can't name.
 - **Blind pairs:** two brands/versions of one thing (butter, soy sauce, canned tomato) blind. Differences pop when labels stop talking.
-- **Taste-as-you-go, always:** every stage of every dish — raw sauce, mid-simmer, pre-serve. Every taste is a rep. (Restriction: not raw-meat mixtures — fry a mini test-patty; that's the pro move too.)
+- **Taste-as-you-go, always:** every stage of every dish — raw sauce, mid-simmer, pre-serve. Every taste is a rep. (**Safety restriction:** never taste **raw meat mixtures** — fry or microwave a 10 s mini test-patty; and never taste **raw flour dough or batter** — verify bread/dough salt by weight and mise en place, per CDC/FDA raw-flour rules.)
 
 ## Deliberate-practice project templates
 
