@@ -39,7 +39,7 @@ Brought to you by **[Maehdakvan](https://github.com/DedInc)**
 
 | 🚀 Get Started | 🧭 Chef Router | 🧩 Domain Skills | 🤖 Agent Protocol | 📏 Kitchen Law |
 |:---:|:---:|:---:|:---:|:---:|
-| [Install](#-quick-start) | [The Orchestrator](#-chef-router--your-head-chef) | [The Library](#-the-skill-library--37-skills-7-layers) | [RRC Loop](#-for-agents--the-route-read-cook-protocol) | [Conventions](#-the-kitchen-law--shared-conventions) |
+| [Install](#-quick-start) | [The Orchestrator](#-chef-router--your-head-chef) | [The Library](#-the-skill-library--40-skills-7-layers) | [RRC Loop](#-for-agents--the-route-read-cook-protocol) | [Conventions](#-the-kitchen-law--shared-conventions) |
 
 ---
 
@@ -131,6 +131,8 @@ This is how adaptation stays useful without pretending that style text can repla
 ---
 
 ## 🧩 The Skill Library — 40 Skills, 7 Layers
+
+*38 domain skills below + 2 shared contracts above = 40 total.*
 
 <details>
 <summary><b>🧠 Core Engine (5 skills)</b></summary>
@@ -273,8 +275,8 @@ Use **`chef-router`** when the full repository/workspace is available, or use in
 |:---|:---|
 | **Total Skills** | 40 |
 | **World Cuisine Grammars** | 8 (+1 bridge) |
-| **Reference Documents** | 26 |
-| **Markdown Files** | 71 |
+| **Reference Documents** | 32 |
+| **Markdown Files** | 78 |
 | **Words of Culinary Knowledge** | ~45,000 |
 | **Always-On Safety/Adaptation Layers** | 2 |
 | **Max Skills per Task (Router Law)** | 5 |
