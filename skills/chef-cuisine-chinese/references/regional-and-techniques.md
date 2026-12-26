@@ -14,19 +14,22 @@
 Use traditions as FLAVOR DIALECTS: same chicken stir-fry → Sichuan (doubanjiang+peppercorn), Cantonese (ginger-scallion+oyster), Hunan (fresh+pickled chili). One technique, eight wardrobes.
 
 ## 2. Technique specs
-**Stir-fry sequencing (full):** oil-condition wok → aromatics 15–30 s (fragrant, not brown) → protein out when 80% done → hard veg (carrot/broccoli — pre-blanched saves burner power) → soft veg → protein back → sauce down the WALL (sizzle = flavor) → slurry → 30 s gloss → sesame drops off-heat.
-**Chili oil (the house condiment):** flakes + Sichuan peppercorn + star anise + sesame in a jar; oil to 160–170°C (wooden-spoon bubble test) poured over in stages; salt + splash soy. Keeps 2 months; upgrades dumplings, eggs, noodles, life.
-**Egg custard (zheng shui dan):** eggs beaten + 1.5× warm water + salt, strained ×2, covered plate, steam 10–12 min at gentle steam — mirror surface = benchmark; craters = too-violent steam (gentle-methods ladder).
-**Hand-pulled-noodle reality check:** lamian is a years-long skill — route beginners to knife-cut noodles (dao xiao mian style: stiff dough, shave into boiling water) or fresh store noodles, honesty over cosplay.
-**Rice discipline:** jasmine washed, 1:1.1–1.2 water, rest 10 — grains guide owns the tables; day-old fridge rice for frying (B. cereus rules in `chef-food-safety`).
+- **Stir-fry sequencing (full):** oil-condition carbon-steel wok past Leidenfrost (>~175°C) → aromatics 15–30 s (fragrant, not brown) → protein (≤450 g; ≤225 g weak burner) out when 80% done → hard veg (pre-blanched & **steam-dried on a tray**, not ice-bathed) → soft veg (≤225 g) → protein back → sauce down the scorching WALL → slurry → 30 s gloss → sesame drops off-heat.
+- **Chili oil (temperature & botulism safety):** infuse aromatics/flakes in the **95–105°C** sweet spot (max **121°C** — hotter scorches chili flakes bitter; verify with a thermometer). **Botulism gate:** dry-spice-only chili oil keeps refrigerated for weeks, but **if fresh garlic, scallions, ginger, or fresh herbs remain in the oil, store strictly at ≤4°C for ≤4 days (or freeze)** — never store fresh-allium oils at room temperature or for months.
+- **Velveting (450 g protein):** 3–4 g salt, 20 ml Shaoxing/water, 2 g baking soda (beef/pork), 1 egg white, 6 g cornstarch → rest 15–30 min → oil blanch 163°C 30 s OR water blanch 30–60 s.
+- **Alkaline shrimp brine:** 2.5% salt + 2% baking soda for 15–30 min; rinse/pat dry before cooking.
+- **Tofu blanch:** simmer cubes in salted boiling water 1–2 min instead of pressing; drain on paper towels.
+- **Egg custard (zheng shui dan):** eggs beaten + 1.5× warm water + salt, strained ×2, covered plate, steam 10–12 min at gentle steam — mirror surface = benchmark; craters = too-violent steam (`chef-gentle-methods-guide`).
+- **Hand-pulled-noodle reality check:** lamian is a years-long skill — route beginners to knife-cut noodles (dao xiao mian style: stiff dough, shave into boiling water) or fresh store noodles.
+- **Rice discipline:** jasmine washed, non-linear water formula (`chef-grains-legumes-guide`), rest 10 min; day-old fridge rice for frying (*B. cereus* rules in `chef-food-safety`).
 
 ## 3. Localization notes (→ chef-ingredient-localizer)
 | Missing | Honest substitute |
 |---|---|
-| Shaoxing wine | Dry sherry (best), sake+pinch sugar; skip cooking-wine-with-salt brands if possible |
+| Shaoxing wine | Dry sherry (best), sake+pinch sugar; skip salted cooking-wine brands if possible |
 | Doubanjiang | Miso + chili flakes + splash soy (different but functional); or gochujang-leaning profile — declare the trade |
-| Sichuan peppercorns | No true substitute for má; black pepper + coriander seed approximates aroma, numbing absent — say so |
+| Sichuan peppercorns | No true substitute for má; black pepper + coriander seed approximates aroma, numbing absent — say so. Use husks only, discard black seeds/stems |
 | Dark soy | Light soy + pinch molasses/sugar caramel |
 | Oyster sauce | Hoisin thinned + soy (sweeter); or mushroom "oyster" sauce |
-| Fresh noodles | Dried wheat noodles; spaghetti + baked-soda trick (ramen hack from world-classics) |
+| Fresh noodles | Dried wheat noodles; spaghetti + baked-soda trick (`chef-world-classics`) |
 | Gai lan / bok choy | Broccoli / young cabbage / chard stems+leaves split-timed |
