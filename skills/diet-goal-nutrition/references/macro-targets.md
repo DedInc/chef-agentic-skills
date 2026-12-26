@@ -28,7 +28,7 @@ Use user-provided calorie/macro targets as the default. If the user explicitly a
 | Cottage cheese 5% (tvorog) | 17 | 5 | 120 | Dessert-capable protein |
 | Greek yogurt 2% | 8–10 | 2 | 70 | Sauce base + breakfast |
 | Shrimp | 20 | 1 | 90 | Fast + lean |
-| Lentils (dry) | 24 | 1 | 340 | With grain = complete-enough; counts as carb too |
+| Lentils (dry) | 24 | 1 | 340 | Combine legumes/grains across the day (no per-meal pairing required); counts as carb too |
 | Tofu firm | 14 | 8 | 145 | Takes any marinade |
 | Whey scoop (~30 g) | 22–24 | 1–2 | 110–120 | Baking-compatible (pancakes, oats) |
 

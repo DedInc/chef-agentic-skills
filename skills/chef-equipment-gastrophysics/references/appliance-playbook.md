@@ -5,6 +5,9 @@
 Use thickness-based total times (from 5°C fridge start) OR verified core hold times. **Acidic marinades double *Listeria* hold time** (Hansen & Knøchel 1996). Whole-muscle steak below 54.4°C is a short-cook texture preference (<4 h danger-zone rule), not pasteurized.
 
 ### Poultry — 7D *Salmonella* core hold (5% / 12% fat) & 6D *Listeria* thickness (`Table 4.7`)
+
+*Source note:* numbers below follow the conservative Baldwin (2009) table; FSIS Revised Appendix A (2021, FSIS-GD-2021-0014, 5% fat) separates chicken (60°C: 27.5 min; 62.8°C: 9.2 min; 65.6°C: 2.8 min; 71.1°C: 14.8 s) vs turkey (65.6°C: 3.7 min).
+
 | Core Temp | Core Hold (5% / 12% fat) | Thickness (6D *Listeria*) | 60.5°C | 63.5°C | 66.0°C |
 |---|---|---|---|---|---|
 | 57.8°C | 68.4 / 81.4 min | 25 mm | 1:09 | 0:46 | 0:38 |

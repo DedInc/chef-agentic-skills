@@ -6,7 +6,7 @@ Reviewed for this update: 2026-12-26. Recheck current authoritative guidance whe
 |---|---|---|
 | S1 | [FoodSafety.gov — Safe minimum internal temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) | Household endpoints, poultry (incl. duck) vs ground meat, 3-minute rest, fish and eggs |
 | S2 | [FoodSafety.gov — Cold food storage](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts) | Refrigerated storage windows and freezing caveats |
-| S3 | [FSA — Home food fact checker](https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker) | Rice: rapid cooling, ideally within 1 hour; 24-hour refrigerated window; reheat once |
+| S3 | [FSA — Home food fact checker](https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker) & [FSA — Cooking your food](https://www.food.gov.uk/safety-hygiene/cooking-your-food) | Rice: rapid cooling, ideally within 1 hour; 24-hour refrigerated window; reheat once |
 | S4 | [FDA — Selecting and serving fresh and frozen seafood safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely) | Raw seafood risk, parasite-freezing limits, mercury, cooking and cold-chain controls |
 | S5 | [FDA — Egg safety](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety) | Pasteurized eggs for raw/undercooked preparations (meringues, mayo, carbonara); firm white/yolk baseline |
 | S6 | [USDA FSIS — Refrigerated cooked food](https://ask.fsis.usda.gov/article/How-long-will-cooked-food-stay-safe-in-the-refrigerator) | Most leftovers 3–4 days, refrigeration slows rather than stops microbial growth |

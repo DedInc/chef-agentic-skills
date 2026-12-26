@@ -65,7 +65,7 @@ Format: primary cue → verification → timer range (orientation only). Temps i
 | Butter (brown) | Foam subsides, milk solids gold (~120°C), NUTTY smell | Pour out immediately (pan carryover burns it) | 3–5 min |
 | Oil (fry-ready) | Wooden spoon handle: steady bubbles around it; shimmer not smoke | Thermometer 170–180°C | — |
 | Pan sauce | Coats spoon back; line drawn holds; bubbles get lazy-glossy | Spoon test | 3–8 min reducing |
-| Jam | Wrinkles when pushed on a frozen plate | **104–105°C at sea level** (subtract ~1°C per ~165–300 m altitude; e.g., ~101–102°C at 700–900 m) | 20–40 min |
+| Jam | Wrinkles when pushed on a frozen plate | **104–105°C at sea level** (subtract ~1°C per ~300 m / 1,000 ft altitude; e.g., ~101–102°C at 700–900 m) | 20–40 min |
 | Deep-fry doneness | Bubbling quiets (moisture gone) + floats confidently + gold | Probe thickest piece | per item |
 
 ## Reading the pan itself

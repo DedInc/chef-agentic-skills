@@ -9,7 +9,7 @@ Modeled on culinary-school sequencing (fundamentals → techniques → stations 
 
 ## Level 1 — The commis foundation (month 1–2)
 **Skills:** eggs five ways (boiled ladder, scrambled soft, fried lacy, omelet, poached); rice + pasta done right (grains guide); one great pan-seared protein; basic pan sauce; vegetables roasted properly (200°C+, space, salt); soup from a soffritto base.
-**Drills:** the ×5 dish project on roast chicken OR kotlety; knife 10 min/day; taste-as-you-go installed as reflex.
+**Drills:** the ×5 dish project on roast chicken OR kotlety; knife 10 min/day; taste-as-you-go installed as reflex (cooked/safe components only — never raw meat/flour).
 **Graduation test:** cook a weeknight dinner — seared protein + pan sauce + two sides — landing together, warm, seasoned, in ≤60 min, kitchen clean at plating (the clean kitchen IS part of the test; that's brigade thinking).
 
 ## Level 2 — Technique blocks / "stations" (month 3–6)

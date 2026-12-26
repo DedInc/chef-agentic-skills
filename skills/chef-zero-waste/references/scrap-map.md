@@ -52,7 +52,7 @@
 | Scrap | Use |
 |---|---|
 | Stale bread | Crumbs / croutons / panade / panzanella / French toast / bread soup / kvass |
-| Pickle brine | Chicken brine (buttermilk-fried vibes), dressings, potato-salad seasoning, brine-cured eggs |
+| Pickle brine | Chicken brine (buttermilk-fried vibes — discard after raw-chicken contact), dressings, potato-salad seasoning, brine-cured eggs |
 | Kraut/kimchi juice | Dressings, bloody-mary direction, next batch starter |
 | Aquafaba (chickpea liquid) | Meringue/mayo (restrictions skill §3) |
 | Whey (from tvorog/paneer) | Bread/pancake liquid, brining, smoothies, grain-cooking liquid |

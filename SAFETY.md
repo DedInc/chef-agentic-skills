@@ -7,7 +7,7 @@ This repository uses culinary expertise for quality and authoritative safety gui
 Reviewed 2026-12-26:
 
 - FoodSafety.gov — safe minimum internal temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
-- Food Standards Agency — rice/leftovers guidance: https://www.food.gov.uk/safety-hygiene/cooking-your-food and https://www.gov.uk/government/publications/student-guide-to-food-safety-and-hygiene/student-guide-to-food-safety-and-hygiene
+- Food Standards Agency — rice/leftovers guidance: https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker and https://www.food.gov.uk/safety-hygiene/cooking-your-food
 - National Center for Home Food Preservation — garlic in oil: https://nchfp.uga.edu/how/freeze/vegetable/freezing-garlic-in-oil/
 - National Center for Home Food Preservation — preservation methods & steam-canning updates: https://nchfp.uga.edu/
 - FDA — seafood safety: https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely

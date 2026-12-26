@@ -64,7 +64,7 @@ Filled raw-meat dumplings must reach the corresponding safety endpoint (**71°C 
 | Neapolitan (250 g / 30 cm) | 285°C / 7–8 min (pizza oven 455–485°C / 60–90 s) | Drain fior di latte overnight; basil under cheese; eats best within 2 min |
 | New York (400 g / 35 cm) | 285°C / 8–10 min | Cheese all the way to edge (no exposed sauce ring) |
 | Detroit (500 g / 35×25 cm) | 275°C / 14–15 min | Dry cheese to pan walls (frico); hot sauce (70°C) AFTER bake |
-| Deep-Dish (700 g / Ø32×5 cm) | 260°C / 15–30 min (foil rim if needed) | Cheese slices UNDER fillings; hot sauce (65–70°C) AFTER bake |
+| Deep-Dish (700 g / Ø32×5 cm) | 260°C / 15–30 min (loaded 700 g deep-dish typically needs 25–35 min; verify molten cheese & baked bottom, not just 15 min; foil rim if needed) | Cheese slices UNDER fillings; hot sauce (65–70°C) AFTER bake |
 | NY Square (700 g / 46×33 cm) | 260°C / 10–12 + 10–15 min | Full par-bake → cool → **flip flat-side up** → top & bake (do NOT flip Al Taglio) |
 
 *Safety:* Always pre-cook raw sausage/ground meat before assembling pizza; refrigerate leftovers <=2 h.

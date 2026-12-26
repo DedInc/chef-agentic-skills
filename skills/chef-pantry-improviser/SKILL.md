@@ -27,7 +27,7 @@ A dish needs: protein + starch (optional) + vegetable + flavor system + fat + ac
 
 | Template | Skeleton | Minimum viable |
 |---|---|---|
-| Fried rice / grain fry | Day-old grain + hard heat + protein bits + veg + soy/egg | Rice, eggs, any allium |
+| Fried rice / grain fry | Day-old grain (≤24 h chilled, FSA) + hard heat + protein bits + veg + soy/egg | Rice, eggs, any allium |
 | Frittata / omelet bake | Eggs + anything sautable + cheese optional | 4+ eggs, one vegetable |
 | Pasta of what-there-is | Pasta + fat/emulsion + 1–2 accents + pasta water | Pasta, garlic, oil or butter |
 | One-pot rice (plov-adjacent) | Sautéed protein/veg + rice + measured liquid | Rice, onion, any protein |

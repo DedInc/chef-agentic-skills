@@ -44,4 +44,4 @@ Read `references/regional-and-techniques.md` for the Eight Traditions map, velve
 - **Congee:** 1 rice : 8–10 water, 60–90 min (tables in `chef-grains-legumes-guide`).
 
 ## Beginner ramp (для тех кто "ниче не может")
-Start order: (1) egg fried rice (teaches wok heat, fridge-cold day-old rice — `chef-food-safety` *B. cereus* rules), (2) smashed cucumbers (zero heat), (3) one premixed-sauce chicken stir-fry with velveting, (4) red-braised anything, (5) steamed fish. Each step = one new mechanism only.
+Start order: (1) egg fried rice (teaches wok heat, fridge-cold day-old rice (≤24 h chilled, FSA — `chef-food-safety` *B. cereus* rules)), (2) smashed cucumbers (zero heat), (3) one premixed-sauce chicken stir-fry with velveting, (4) red-braised anything, (5) steamed fish. Each step = one new mechanism only.

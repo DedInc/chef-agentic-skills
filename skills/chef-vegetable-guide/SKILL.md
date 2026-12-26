@@ -15,7 +15,7 @@ Read `references/vegetable-tables.md` for per-vegetable methods, temps, and time
 1. **Water is the enemy of flavor.** Flavor concentrates when water leaves (roasting, searing, grilling) and dilutes when water enters (boiling). Boil only when the water is the dish (soups) or for blanching.
 2. **Roast hot: 200–220°C**, cut evenly, tossed in enough oil to coat (1–2 tbsp per tray), in ONE layer with space. A crowded tray steams; two trays beat one pile. Salt before roasting; acid/fresh elements after.
 3. **Brown = flavor.** Maillard and caramelization apply to vegetables fully. Pale roasted vegetables are unfinished.
-4. **Blanch green vegetables** in aggressively salted boiling water (10 g/L) for minutes, then ice/cold-rinse to lock color. Add acid only at serving — acid + time turns greens olive-drab.
+4. **Blanch green vegetables** in aggressively salted boiling water (10 g/L) for minutes, then ice/cold-rinse to lock color (for stir-fry, steam-dry hot on a tray instead of icing). Add acid only at serving — acid + time turns greens olive-drab.
 5. **Cut size = cooking method.** Big chunks for long roasts/braises, small dice for quick sautés and soups. Mixed sizes = mixed doneness.
 6. **Stagger by density** when combining: onions/carrots/roots first, peppers/zucchini mid, greens/garlic/peas last.
 7. **Season vegetables like they matter:** salt during cooking, acid at the end, and a finisher (butter, good oil, nuts, herbs, cheese) on anything served as its own dish.

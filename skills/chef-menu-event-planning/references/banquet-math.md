@@ -28,7 +28,7 @@ Kids 4–12: ×0.5. Teens: ×1.2 (yes, more than adults). Long feast (4 h+): +20
 | 8–12 | Braises/roasts/traybakes only for mains; sear-dishes out; plated → family style |
 | 15–25 | Two proteins max (one braise + one roast), everything make-ahead, buffet; borrow a second fridge shelf/cooler |
 | 25+ | Catering logic: cold table + 1–2 hot crowd dishes (plov, big braise); disposable-friendly; delegate zones |
-Pot math: soup 300–350 ml/guest first-course, 500 ml as main. Plov-type: 100–120 g dry rice + 150 g meat per guest. Scaling corrections (salt sub-linear, sear batches) — see `chef-kitchen-economics` §5.
+Pot math: soup 300–350 ml/guest first-course, 500 ml as main. Plov-type: 100–120 g dry rice + 150 g meat per guest. Scaling corrections (salt linear by mass / conservative start, non-linear rice water, sear batches) — see `chef-kitchen-economics` §5.
 
 ## 3. Timeline templates
 **Dinner party for 8 (serve 19:00), sample:**

@@ -75,5 +75,5 @@ Effective price = price ÷ yield (+ credit the bonus stock). A "cheap" whole fis
 
 ## 6. Budget-week template (feeds 2–4, one shop)
 - Buy: whole chicken, 500 g ground meat, dried legumes, rice + pasta + potatoes, cabbage/carrots/onions, seasonal veg ×3, eggs ×10, dairy basics, canned tomatoes ×2, bread.
-- Cook: Day 1 roast chicken + veg (carcass → stock overnight — chill promptly). Day 2 stock → soup + leftover chicken. Day 3 lentil-blend bolognese (half for freezer). Day 4 egg fried rice with odds and ends (using <=24 h chilled rice or freshly fanned rice). Day 5 legume curry/stew. Day 6 kotlety + mash. Day 7 freezer bolognese or "pantry improviser night" with what remains.
+- Cook: Day 1 roast chicken + veg (refrigerate carcass overnight; never leave hot stock on the stove overnight). Day 2 simmer stock → rapid shallow chill → soup + leftover chicken. Day 3 lentil-blend bolognese (half for freezer). Day 4 egg fried rice with odds and ends (using <=24 h chilled rice or freshly fanned rice). Day 5 legume curry/stew. Day 6 kotlety + mash. Day 7 freezer bolognese or "pantry improviser night" with what remains.
 - Every dish maps to a guide in this skillset — budget ≠ boring; budget = technique carrying the load.
